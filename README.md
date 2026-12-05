@@ -7,6 +7,9 @@ la compara contra el sistema y detecta datos dudosos.
 Flujo previsto: extractor local (Python) → `landing/` → Databricks Free Edition
 (notebooks bronce, plata, oro) → agente que responde preguntas en español.
 
+El planteamiento completo (problemática, antecedentes, metodología, diseño del agente,
+casos de alerta y plan de trabajo) está en [PROYECTO_INVESTIGACION.md](PROYECTO_INVESTIGACION.md).
+
 ## Estado
 
 | Fase | Contenido | Estado |
@@ -21,6 +24,7 @@ Flujo previsto: extractor local (Python) → `landing/` → Databricks Free Edit
 ## Estructura
 
 ```
+PROYECTO_INVESTIGACION.md      el proyecto de investigación completo
 config/series.csv              códigos de series (codigo, nombre)
 extractor/extraer_bcrp.py      extractor: baja los datos del BCRP a landing/
 extractor/credenciales.py      lee el .env con las credenciales de Databricks
