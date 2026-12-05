@@ -1,0 +1,9 @@
+# credenciales: nunca se suben al repo
+.env
+
+# datos crudos descargados (se regeneran con el extractor)
+landing/*
+!landing/.gitkeep
+
+__pycache__/
+*.pyc
