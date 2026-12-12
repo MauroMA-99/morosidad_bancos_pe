@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Flujo interno de 01_bronze.py</title>
+<desc id="d">El notebook corre en cuatro tramos. Entrada: declara los mismos tres widgets que 00_preparacion y los valida contra la expresión [a-z0-9_]+, y antes de leer nada comprueba qué hay en el Volume, porque una extracción válida trae manifiesto.json y una carpeta celdas; si encuentra una carpeta ajena se detiene y la nombra. Carga: construye bronze_files leyendo los manifiestos con read_files en modo multiLine y desplegando el array de archivos con explode, una fila por archivo pedido incluidos los ausentes; y construye bronze_cells leyendo las transcripciones en CSV con multiLine y escape de comilla doble, con esquema fijo y sin inferir tipos, una fila por celda no vacía. Controles de integridad: cinco comprobaciones en una sola consulta, y cualquiera distinta de cero detiene el notebook, porque una tabla incompleta que termina en verde es la peor salida posible. Salida: un resumen de la carga por carpeta y cuadro, un aviso de las denominaciones que no resuelven contra ref_entities que no falla el notebook porque normalizar la identidad es trabajo de silver, y el recordatorio de vaciar el Volume.</desc>
+
+<defs>
+  <marker id="ar" viewBox="0 0 10 8" refX="9.2" refY="4" markerWidth="8" markerHeight="6.4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#9AA6B2"/></marker>
+</defs>
+
+<rect width="1000" height="600" fill="#FFFFFF"/>
+
+<text x="28" y="34" font-size="15"><tspan font-family="Consolas, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#1F2933">01_bronze.py</tspan><tspan dx="14" font-size="13" fill="#5A6672">del Volume a las dos tablas de bronze · una corrida por extracción</tspan></text>
+<text x="972" y="34" font-size="11.5" fill="#8A94A0" text-anchor="end">notebook · Databricks Free Edition</text>
+
+<!-- ============ 1 · ENTRADA ============ -->
+<rect x="28" y="62" width="462" height="240" rx="9" fill="#ECFEFF" stroke="#B6E3EA"/>
+<rect x="42" y="76" width="3.5" height="16" rx="1.8" fill="#0E7490"/>
+<text x="54" y="89" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0E7490">1 · ENTRADA</text>
+
+<rect x="42" y="104" width="434" height="80" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="56" y="126" font-size="11.5" font-weight="600" fill="#1F2933">parámetros y validación</text>
+<text x="56" y="147" font-size="10.5" fill="#5A6672">widgets catalogo · esquema · volume, los mismos que 00_preparacion</text>
+<text x="56" y="165" font-size="10.5" fill="#5A6672">los tres se validan contra [a-z0-9_]+ antes de entrar en el SQL</text>
+
+<line x1="259" y1="186" x2="259" y2="198" stroke="#9AA6B2" stroke-width="1.3" marker-end="url(#ar)"/>
+
+<rect x="42" y="200" width="434" height="88" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="56" y="222" font-size="11.5" font-weight="600" fill="#1F2933">qué hay en el Volume, antes de leer nada</text>
+<text x="56" y="243" font-size="10.5" fill="#5A6672">una extracción válida trae manifiesto.json y una carpeta celdas/</text>
+<text x="56" y="261" font-size="10.5" fill="#B4322B">si hay una carpeta ajena, se detiene y la nombra: read_files inferiría</text>
+<text x="56" y="276" font-size="10.5" fill="#B4322B">su esquema y el error hablaría de columnas que nadie puso ahí</text>
+
+<line x1="494" y1="202" x2="506" y2="202" stroke="#9AA6B2" stroke-width="1.3" marker-end="url(#ar)"/>
+
+<!-- ============ 2 · CARGA ============ -->
+<rect x="510" y="62" width="462" height="240" rx="9" fill="#FFF7ED" stroke="#F3D4AE"/>
+<rect x="524" y="76" width="3.5" height="16" rx="1.8" fill="#B45309"/>
+<text x="536" y="89" font-size="11" font-weight="700" letter-spacing="1.2" fill="#B45309">2 · CARGA</text>
+<text x="958" y="89" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#B45309" text-anchor="end">CREATE OR REPLACE · RELEE TODO</text>
+
+<rect x="524" y="104" width="434" height="80" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="538" y="126" font-size="11.5" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#1F2933">bronze_files</text>
+<text x="538" y="147" font-size="10.5" fill="#5A6672">lee los manifiesto.json con multiLine y despliega archivos con explode</text>
+<text x="538" y="165" font-size="10.5" fill="#5A6672">una fila por archivo PEDIDO, también los ausentes · 568 filas</text>
+
+<line x1="741" y1="186" x2="741" y2="198" stroke="#9AA6B2" stroke-width="1.3" marker-end="url(#ar)"/>
+
+<rect x="524" y="200" width="434" height="88" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="538" y="222" font-size="11.5" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#1F2933">bronze_cells</text>
+<text x="538" y="243" font-size="10.5" fill="#5A6672">lee celdas/*.csv con multiLine y escape de comilla doble: 830 celdas</text>
+<text x="538" y="258" font-size="10.5" fill="#5A6672">llevan un salto de línea dentro y sin eso la carga se corrompe en silencio</text>
+<text x="538" y="276" font-size="10.5" fill="#5A6672">esquema fijo, sin inferir: todo sigue siendo texto · 1 067 336 filas</text>
+
+<line x1="500" y1="304" x2="500" y2="322" stroke="#9AA6B2" stroke-width="1.3" marker-end="url(#ar)"/>
+
+<!-- ============ 3 · CONTROLES ============ -->
+<rect x="28" y="326" width="944" height="118" rx="9" fill="#FEF2F2" stroke="#F3C9C6"/>
+<rect x="42" y="340" width="3.5" height="16" rx="1.8" fill="#B4322B"/>
+<text x="54" y="353" font-size="11" font-weight="700" letter-spacing="1.2" fill="#B4322B">3 · CONTROLES DE INTEGRIDAD</text>
+<text x="958" y="353" font-size="10" fill="#B4322B" text-anchor="end">una sola consulta · cualquiera distinto de cero detiene el notebook</text>
+
+<rect x="42" y="366" width="173" height="62" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="54" y="386" font-size="10" fill="#5A6672">celdas sin su archivo</text>
+<text x="54" y="400" font-size="10" fill="#5A6672">en el manifiesto</text>
+<text x="54" y="418" font-size="9.5" fill="#8A94A0">se subió de más</text>
+
+<rect x="227" y="366" width="173" height="62" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="239" y="386" font-size="10" fill="#5A6672">archivos descargados</text>
+<text x="239" y="400" font-size="10" fill="#5A6672">sin ninguna celda</text>
+<text x="239" y="418" font-size="9.5" fill="#8A94A0">se subió de menos</text>
+
+<rect x="412" y="366" width="173" height="62" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="424" y="386" font-size="10" fill="#5A6672">recuento distinto del</text>
+<text x="424" y="400" font-size="10" fill="#5A6672">que anotó el extractor</text>
+<text x="424" y="418" font-size="9.5" fill="#8A94A0">la lectura se partió</text>
+
+<rect x="597" y="366" width="173" height="62" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="609" y="386" font-size="10" fill="#5A6672">período declarado que</text>
+<text x="609" y="400" font-size="10" fill="#5A6672">no cuadra con el pedido</text>
+<text x="609" y="418" font-size="9.5" fill="#8A94A0">solo los mensuales</text>
+
+<rect x="782" y="366" width="173" height="62" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="794" y="386" font-size="10" fill="#5A6672">archivos en estado</text>
+<text x="794" y="400" font-size="10" fill="#5A6672">fallido</text>
+<text x="794" y="418" font-size="9.5" fill="#8A94A0">la extracción traía algo malo</text>
+
+<line x1="500" y1="446" x2="500" y2="464" stroke="#9AA6B2" stroke-width="1.3" marker-end="url(#ar)"/>
+
+<!-- ============ 4 · SALIDA ============ -->
+<rect x="28" y="468" width="944" height="104" rx="9" fill="#F5F3FF" stroke="#D8CEF6"/>
+<rect x="42" y="482" width="3.5" height="16" rx="1.8" fill="#6D28D9"/>
+<text x="54" y="495" font-size="11" font-weight="700" letter-spacing="1.2" fill="#6D28D9">4 · SALIDA</text>
+
+<rect x="42" y="508" width="297" height="50" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="54" y="528" font-size="11" font-weight="600" fill="#1F2933">resumen de la carga</text>
+<text x="54" y="546" font-size="10" fill="#5A6672">por carpeta y cuadro: pedidos, ausentes, celdas</text>
+
+<rect x="351" y="508" width="297" height="50" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="363" y="528" font-size="11" font-weight="600" fill="#1F2933">denominaciones que no resuelven</text>
+<text x="363" y="546" font-size="10" fill="#5A6672">avisa, no falla: la identidad la normaliza silver</text>
+
+<rect x="660" y="508" width="297" height="50" rx="6" fill="#FFFFFF" stroke="#E3E9EE"/>
+<text x="672" y="528" font-size="11" font-weight="600" fill="#1F2933">siguiente paso</text>
+<text x="672" y="546" font-size="10" fill="#5A6672">vaciar el Volume con limpiar_volume.py</text>
+</svg>

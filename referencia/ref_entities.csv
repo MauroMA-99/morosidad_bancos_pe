@@ -1,0 +1,32 @@
+denominacion,codigo,nombre,tipo
+TOTAL CAJAS MUNICIPALES,total_cm,TOTAL CM,agregado
+TOTAL CM,total_cm,TOTAL CM,agregado
+TOTAL CAJAS MUNICIPALES DE AHORRO Y CREDITO,total_cmac,TOTAL CMAC,agregado
+TOTAL CAJAS MUNICIPALES DE AHORRO Y CRÉDITO,total_cmac,TOTAL CMAC,agregado
+TOTAL CMAC,total_cmac,TOTAL CMAC,agregado
+CMAC Arequipa,cmac_arequipa,CMAC Arequipa,cmac
+CMAC Arequipa (*),cmac_arequipa,CMAC Arequipa,cmac
+CMAC Arequipa**,cmac_arequipa,CMAC Arequipa,cmac
+CMAC Cusco,cmac_cusco,CMAC Cusco,cmac
+CMAC Del Santa,cmac_del_santa,CMAC Del Santa,cmac
+CMAC Huancayo,cmac_huancayo,CMAC Huancayo,cmac
+CMAC Ica,cmac_ica,CMAC Ica,cmac
+CMAC Maynas,cmac_maynas,CMAC Maynas,cmac
+CMAC Paita,cmac_paita,CMAC Paita,cmac
+CMAC Piura,cmac_piura,CMAC Piura,cmac
+CMAC Piura /2,cmac_piura,CMAC Piura,cmac
+CMAC Piura 1/,cmac_piura,CMAC Piura,cmac
+CMAC Piura 2/,cmac_piura,CMAC Piura,cmac
+CMAC Piura**,cmac_piura,CMAC Piura,cmac
+CMAC Piura***,cmac_piura,CMAC Piura,cmac
+CMAC Piura1/,cmac_piura,CMAC Piura,cmac
+CMAC Piura2/,cmac_piura,CMAC Piura,cmac
+CMAC Sullana,cmac_sullana,CMAC Sullana,cmac
+CMAC Sullana *,cmac_sullana,CMAC Sullana,cmac
+CMAC Sullana*,cmac_sullana,CMAC Sullana,cmac
+CMAC Sullana**,cmac_sullana,CMAC Sullana,cmac
+CMAC Sullana1/,cmac_sullana,CMAC Sullana,cmac
+CMAC Tacna,cmac_tacna,CMAC Tacna,cmac
+CMAC Trujillo,cmac_trujillo,CMAC Trujillo,cmac
+CMCP Lima,cmcp_lima,CMCP Lima,cmcp
+Caja Municipal de Crédito Popular Lima,cmcp_lima,CMCP Lima,cmcp

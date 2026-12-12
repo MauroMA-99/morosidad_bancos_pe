@@ -1,0 +1,8 @@
+# Dependencias de los scripts que corren en la PC.
+#
+#     python -m pip install -r requirements.txt
+
+requests>=2.31      # descarga de la SBS y API de archivos de Databricks
+xlrd>=2.0           # lee los .XLS antiguos, formato OLE, que es lo que publica la SBS
+openpyxl>=3.1       # lee los que llegan como XLSX pese a tener extensión .XLS
+databricks-sql-connector>=3.0   # INSERT de las tablas de referencia, sin pasar por el Volume

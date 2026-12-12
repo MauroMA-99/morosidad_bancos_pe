@@ -7,3 +7,7 @@ landing/*
 
 __pycache__/
 *.pyc
+
+# vista previa de los notebooks: se regenera con
+#     python extractor/subir_notebooks.py --ipynb
+notebooks_databricks/*.ipynb
