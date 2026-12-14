@@ -4,6 +4,10 @@
 # datos crudos descargados (se regeneran con el extractor)
 landing/*
 !landing/.gitkeep
+# salvo una extracción de muestra, para leerla desde GitHub: manifiesto y celdas,
+# sin los Excel originales
+!landing/2026-12-08_200701/
+landing/2026-12-08_200701/crudo/
 
 __pycache__/
 *.pyc

@@ -1,0 +1,367 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1301,2021-09,Indic-CM,0,0,Actualizado al 17/11/2021,texto
+C-1301,2021-09,Indic-CM,1,0,Indicadores Financieros por Caja Municipal,texto
+C-1301,2021-09,Indic-CM,1,9,Indicadores Financieros por Caja Municipal,texto
+C-1301,2021-09,Indic-CM,2,0,2021-09-30,fecha
+C-1301,2021-09,Indic-CM,2,9,2021-09-30,fecha
+C-1301,2021-09,Indic-CM,4,1,CMAC                      Arequipa,texto
+C-1301,2021-09,Indic-CM,4,2,CMAC Cusco,texto
+C-1301,2021-09,Indic-CM,4,3,CMAC Del Santa,texto
+C-1301,2021-09,Indic-CM,4,4,CMAC Huancayo,texto
+C-1301,2021-09,Indic-CM,4,5,"CMAC 
+Ica ",texto
+C-1301,2021-09,Indic-CM,4,6,CMAC                           Maynas,texto
+C-1301,2021-09,Indic-CM,4,7,CMAC                          Paita,texto
+C-1301,2021-09,Indic-CM,4,10,CMAC Piura,texto
+C-1301,2021-09,Indic-CM,4,11,CMAC Sullana,texto
+C-1301,2021-09,Indic-CM,4,12,"CMAC 
+Tacna",texto
+C-1301,2021-09,Indic-CM,4,13,CMAC Trujillo,texto
+C-1301,2021-09,Indic-CM,4,14,"TOTAL
+CMAC",texto
+C-1301,2021-09,Indic-CM,4,15,"CMCP
+Lima",texto
+C-1301,2021-09,Indic-CM,4,16,"TOTAL
+CM",texto
+C-1301,2021-09,Indic-CM,6,0,SOLVENCIA,texto
+C-1301,2021-09,Indic-CM,6,9,SOLVENCIA,texto
+C-1301,2021-09,Indic-CM,7,0,Ratio de Capital Global,texto
+C-1301,2021-09,Indic-CM,7,1,17.25,numero
+C-1301,2021-09,Indic-CM,7,2,13.19,numero
+C-1301,2021-09,Indic-CM,7,3,8.53,numero
+C-1301,2021-09,Indic-CM,7,4,14.14,numero
+C-1301,2021-09,Indic-CM,7,5,14.35,numero
+C-1301,2021-09,Indic-CM,7,6,17.73,numero
+C-1301,2021-09,Indic-CM,7,7,15.41,numero
+C-1301,2021-09,Indic-CM,7,9,Ratio de Capital Global,texto
+C-1301,2021-09,Indic-CM,7,10,15.96,numero
+C-1301,2021-09,Indic-CM,7,11,8.93,numero
+C-1301,2021-09,Indic-CM,7,12,13.06,numero
+C-1301,2021-09,Indic-CM,7,13,18.59,numero
+C-1301,2021-09,Indic-CM,7,14,14.90951222308807,numero
+C-1301,2021-09,Indic-CM,7,15,14.51,numero
+C-1301,2021-09,Indic-CM,7,16,14.903292673547025,numero
+C-1301,2021-09,Indic-CM,8,0,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2021-09,Indic-CM,8,1,8.25,numero
+C-1301,2021-09,Indic-CM,8,2,8.39,numero
+C-1301,2021-09,Indic-CM,8,3,3.89,numero
+C-1301,2021-09,Indic-CM,8,4,8.58,numero
+C-1301,2021-09,Indic-CM,8,5,6.67,numero
+C-1301,2021-09,Indic-CM,8,6,5.38,numero
+C-1301,2021-09,Indic-CM,8,7,4.08,numero
+C-1301,2021-09,Indic-CM,8,9,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2021-09,Indic-CM,8,10,8.72,numero
+C-1301,2021-09,Indic-CM,8,11,7.93,numero
+C-1301,2021-09,Indic-CM,8,12,5.81,numero
+C-1301,2021-09,Indic-CM,8,13,4.46,numero
+C-1301,2021-09,Indic-CM,8,14,7.61,numero
+C-1301,2021-09,Indic-CM,8,15,3.56,numero
+C-1301,2021-09,Indic-CM,8,16,7.49,numero
+C-1301,2021-09,Indic-CM,10,0,CALIDAD DE ACTIVOS *,texto
+C-1301,2021-09,Indic-CM,10,9,CALIDAD DE ACTIVOS *,texto
+C-1301,2021-09,Indic-CM,11,0,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2021-09,Indic-CM,11,1,3.28,numero
+C-1301,2021-09,Indic-CM,11,2,3.22,numero
+C-1301,2021-09,Indic-CM,11,3,19.98,numero
+C-1301,2021-09,Indic-CM,11,4,3.8,numero
+C-1301,2021-09,Indic-CM,11,5,4.4,numero
+C-1301,2021-09,Indic-CM,11,6,4.37,numero
+C-1301,2021-09,Indic-CM,11,7,16.76,numero
+C-1301,2021-09,Indic-CM,11,9,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2021-09,Indic-CM,11,10,6.82,numero
+C-1301,2021-09,Indic-CM,11,11,13.98,numero
+C-1301,2021-09,Indic-CM,11,12,17.17,numero
+C-1301,2021-09,Indic-CM,11,13,6.58,numero
+C-1301,2021-09,Indic-CM,11,14,5.69,numero
+C-1301,2021-09,Indic-CM,11,15,11.93,numero
+C-1301,2021-09,Indic-CM,11,16,5.77,numero
+C-1301,2021-09,Indic-CM,12,0,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2021-09,Indic-CM,12,1,2.437143542947062,numero
+C-1301,2021-09,Indic-CM,12,2,2.3709270510291036,numero
+C-1301,2021-09,Indic-CM,12,3,19.37845069126508,numero
+C-1301,2021-09,Indic-CM,12,4,2.89552644364139,numero
+C-1301,2021-09,Indic-CM,12,5,3.6760857275190495,numero
+C-1301,2021-09,Indic-CM,12,6,3.1772162474370846,numero
+C-1301,2021-09,Indic-CM,12,7,15.677735566978301,numero
+C-1301,2021-09,Indic-CM,12,9,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2021-09,Indic-CM,12,10,5.938428933576537,numero
+C-1301,2021-09,Indic-CM,12,11,12.303734929744621,numero
+C-1301,2021-09,Indic-CM,12,12,15.836094354049932,numero
+C-1301,2021-09,Indic-CM,12,13,5.7698169560272845,numero
+C-1301,2021-09,Indic-CM,12,14,4.741330731341032,numero
+C-1301,2021-09,Indic-CM,12,15,8.891761792626736,numero
+C-1301,2021-09,Indic-CM,12,16,4.792799404271215,numero
+C-1301,2021-09,Indic-CM,13,0,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2021-09,Indic-CM,13,1,3.21,numero
+C-1301,2021-09,Indic-CM,13,2,3.15,numero
+C-1301,2021-09,Indic-CM,13,3,18.8,numero
+C-1301,2021-09,Indic-CM,13,4,3.8,numero
+C-1301,2021-09,Indic-CM,13,5,4.41,numero
+C-1301,2021-09,Indic-CM,13,6,4.38,numero
+C-1301,2021-09,Indic-CM,13,7,16.6,numero
+C-1301,2021-09,Indic-CM,13,9,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2021-09,Indic-CM,13,10,6.33,numero
+C-1301,2021-09,Indic-CM,13,11,13.92,numero
+C-1301,2021-09,Indic-CM,13,12,16.63,numero
+C-1301,2021-09,Indic-CM,13,13,6.49,numero
+C-1301,2021-09,Indic-CM,13,14,5.56,numero
+C-1301,2021-09,Indic-CM,13,15,11.84,numero
+C-1301,2021-09,Indic-CM,13,16,5.64,numero
+C-1301,2021-09,Indic-CM,14,0,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2021-09,Indic-CM,14,1,14.04,numero
+C-1301,2021-09,Indic-CM,14,2,9.22,numero
+C-1301,2021-09,Indic-CM,14,3,68.87,numero
+C-1301,2021-09,Indic-CM,14,4,7.5,numero
+C-1301,2021-09,Indic-CM,14,5,3.4,numero
+C-1301,2021-09,Indic-CM,14,6,1.78,numero
+C-1301,2021-09,Indic-CM,14,7,75.92,numero
+C-1301,2021-09,Indic-CM,14,9,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2021-09,Indic-CM,14,10,29.7,numero
+C-1301,2021-09,Indic-CM,14,11,27.25,numero
+C-1301,2021-09,Indic-CM,14,12,71.45,numero
+C-1301,2021-09,Indic-CM,14,13,34.51,numero
+C-1301,2021-09,Indic-CM,14,14,20.87,numero
+C-1301,2021-09,Indic-CM,14,15,15.88,numero
+C-1301,2021-09,Indic-CM,14,16,20.73,numero
+C-1301,2021-09,Indic-CM,15,0,Provisiones / Créditos Atrasados (%),texto
+C-1301,2021-09,Indic-CM,15,1,346.73,numero
+C-1301,2021-09,Indic-CM,15,2,217.61,numero
+C-1301,2021-09,Indic-CM,15,3,109.5,numero
+C-1301,2021-09,Indic-CM,15,4,158.81,numero
+C-1301,2021-09,Indic-CM,15,5,282.71,numero
+C-1301,2021-09,Indic-CM,15,6,198.3,numero
+C-1301,2021-09,Indic-CM,15,7,109.32,numero
+C-1301,2021-09,Indic-CM,15,9,Provisiones / Créditos Atrasados (%),texto
+C-1301,2021-09,Indic-CM,15,10,157.1,numero
+C-1301,2021-09,Indic-CM,15,11,113.73,numero
+C-1301,2021-09,Indic-CM,15,12,109.02,numero
+C-1301,2021-09,Indic-CM,15,13,151.46,numero
+C-1301,2021-09,Indic-CM,15,14,177.63,numero
+C-1301,2021-09,Indic-CM,15,15,86.38,numero
+C-1301,2021-09,Indic-CM,15,16,175.29,numero
+C-1301,2021-09,Indic-CM,16,0,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2021-09,Indic-CM,16,1,5.72,numero
+C-1301,2021-09,Indic-CM,16,2,4.01,numero
+C-1301,2021-09,Indic-CM,16,3,23.52,numero
+C-1301,2021-09,Indic-CM,16,4,5.24,numero
+C-1301,2021-09,Indic-CM,16,5,6.14,numero
+C-1301,2021-09,Indic-CM,16,6,6.68,numero
+C-1301,2021-09,Indic-CM,16,7,18.57,numero
+C-1301,2021-09,Indic-CM,16,9,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2021-09,Indic-CM,16,10,9.75,numero
+C-1301,2021-09,Indic-CM,16,11,19.79,numero
+C-1301,2021-09,Indic-CM,16,12,19.22,numero
+C-1301,2021-09,Indic-CM,16,13,10.31,numero
+C-1301,2021-09,Indic-CM,16,14,8.12,numero
+C-1301,2021-09,Indic-CM,16,15,12.89,numero
+C-1301,2021-09,Indic-CM,16,16,8.18,numero
+C-1301,2021-09,Indic-CM,18,0,EFICIENCIA Y GESTIÓN,texto
+C-1301,2021-09,Indic-CM,18,9,EFICIENCIA Y GESTIÓN,texto
+C-1301,2021-09,Indic-CM,19,0,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2021-09,Indic-CM,19,1,7.431036836452059,numero
+C-1301,2021-09,Indic-CM,19,2,5.901598692849677,numero
+C-1301,2021-09,Indic-CM,19,3,15.063792858693379,numero
+C-1301,2021-09,Indic-CM,19,4,8.121807687178293,numero
+C-1301,2021-09,Indic-CM,19,5,7.881768651616078,numero
+C-1301,2021-09,Indic-CM,19,6,10.221823212812241,numero
+C-1301,2021-09,Indic-CM,19,7,18.9377541341438,numero
+C-1301,2021-09,Indic-CM,19,9,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2021-09,Indic-CM,19,10,8.48709418407679,numero
+C-1301,2021-09,Indic-CM,19,11,6.846116553138389,numero
+C-1301,2021-09,Indic-CM,19,12,8.365759148461644,numero
+C-1301,2021-09,Indic-CM,19,13,8.869074574809733,numero
+C-1301,2021-09,Indic-CM,19,14,7.68612392273425,numero
+C-1301,2021-09,Indic-CM,19,15,13.459239698213226,numero
+C-1301,2021-09,Indic-CM,19,16,7.762552182767974,numero
+C-1301,2021-09,Indic-CM,20,0,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2021-09,Indic-CM,20,1,55.1444558169623,numero
+C-1301,2021-09,Indic-CM,20,2,59.87082710901505,numero
+C-1301,2021-09,Indic-CM,20,3,109.01985172601421,numero
+C-1301,2021-09,Indic-CM,20,4,66.31028276764044,numero
+C-1301,2021-09,Indic-CM,20,5,59.5795729816905,numero
+C-1301,2021-09,Indic-CM,20,6,68.5783894457224,numero
+C-1301,2021-09,Indic-CM,20,7,92.08364106215951,numero
+C-1301,2021-09,Indic-CM,20,9,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2021-09,Indic-CM,20,10,64.17218073267115,numero
+C-1301,2021-09,Indic-CM,20,11,75.24512233625356,numero
+C-1301,2021-09,Indic-CM,20,12,96.75467031294902,numero
+C-1301,2021-09,Indic-CM,20,13,71.8108060721987,numero
+C-1301,2021-09,Indic-CM,20,14,63.91490926407823,numero
+C-1301,2021-09,Indic-CM,20,15,123.85169157674439,numero
+C-1301,2021-09,Indic-CM,20,16,64.63375079817172,numero
+C-1301,2021-09,Indic-CM,21,0,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2021-09,Indic-CM,21,1,15.482863188274596,numero
+C-1301,2021-09,Indic-CM,21,2,12.282038728544684,numero
+C-1301,2021-09,Indic-CM,21,3,15.204968909855815,numero
+C-1301,2021-09,Indic-CM,21,4,13.791133908750874,numero
+C-1301,2021-09,Indic-CM,21,5,14.966736129083754,numero
+C-1301,2021-09,Indic-CM,21,6,17.563166125160997,numero
+C-1301,2021-09,Indic-CM,21,7,24.207898762728043,numero
+C-1301,2021-09,Indic-CM,21,9,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2021-09,Indic-CM,21,10,14.017771860130823,numero
+C-1301,2021-09,Indic-CM,21,11,13.575437522884584,numero
+C-1301,2021-09,Indic-CM,21,12,11.21201127137433,numero
+C-1301,2021-09,Indic-CM,21,13,12.192680060186035,numero
+C-1301,2021-09,Indic-CM,21,14,13.92661519074356,numero
+C-1301,2021-09,Indic-CM,21,15,12.493444285154915,numero
+C-1301,2021-09,Indic-CM,21,16,13.905922756373428,numero
+C-1301,2021-09,Indic-CM,22,0,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2021-09,Indic-CM,22,1,1510.11525610951,numero
+C-1301,2021-09,Indic-CM,22,2,1701.6399695483872,numero
+C-1301,2021-09,Indic-CM,22,3,415.2347104166667,numero
+C-1301,2021-09,Indic-CM,22,4,1321.1407154775827,numero
+C-1301,2021-09,Indic-CM,22,5,1158.786283892165,numero
+C-1301,2021-09,Indic-CM,22,6,962.7550955075595,numero
+C-1301,2021-09,Indic-CM,22,7,439.7018115050167,numero
+C-1301,2021-09,Indic-CM,22,9,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2021-09,Indic-CM,22,10,1296.6211956204156,numero
+C-1301,2021-09,Indic-CM,22,11,1274.1292974272078,numero
+C-1301,2021-09,Indic-CM,22,12,991.2520053857791,numero
+C-1301,2021-09,Indic-CM,22,13,1317.4086681393776,numero
+C-1301,2021-09,Indic-CM,22,14,1348.8136593302227,numero
+C-1301,2021-09,Indic-CM,22,15,954.6559059452055,numero
+C-1301,2021-09,Indic-CM,22,16,1341.9428641640002,numero
+C-1301,2021-09,Indic-CM,23,0,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2021-09,Indic-CM,23,1,34361.31107344262,numero
+C-1301,2021-09,Indic-CM,23,2,40034.11892642857,numero
+C-1301,2021-09,Indic-CM,23,3,8969.069745,numero
+C-1301,2021-09,Indic-CM,23,4,30806.59941090909,numero
+C-1301,2021-09,Indic-CM,23,5,29265.517425106384,numero
+C-1301,2021-09,Indic-CM,23,6,19380.678661739134,numero
+C-1301,2021-09,Indic-CM,23,7,10113.141664615385,numero
+C-1301,2021-09,Indic-CM,23,9,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2021-09,Indic-CM,23,10,21107.186826218905,numero
+C-1301,2021-09,Indic-CM,23,11,34666.24517025975,numero
+C-1301,2021-09,Indic-CM,23,12,21840.585851999997,numero
+C-1301,2021-09,Indic-CM,23,13,23459.397729036144,numero
+C-1301,2021-09,Indic-CM,23,14,29058.107044041888,numero
+C-1301,2021-09,Indic-CM,23,15,9169.721201842105,numero
+C-1301,2021-09,Indic-CM,23,16,28297.02077817724,numero
+C-1301,2021-09,Indic-CM,24,0,Depósitos/ Créditos Directos (%),texto
+C-1301,2021-09,Indic-CM,24,1,85.96,numero
+C-1301,2021-09,Indic-CM,24,2,76.52,numero
+C-1301,2021-09,Indic-CM,24,3,148.05,numero
+C-1301,2021-09,Indic-CM,24,4,83.06,numero
+C-1301,2021-09,Indic-CM,24,5,85.83,numero
+C-1301,2021-09,Indic-CM,24,6,82.6,numero
+C-1301,2021-09,Indic-CM,24,7,90.26,numero
+C-1301,2021-09,Indic-CM,24,9,Depósitos/ Créditos Directos (%),texto
+C-1301,2021-09,Indic-CM,24,10,104.85,numero
+C-1301,2021-09,Indic-CM,24,11,82.84,numero
+C-1301,2021-09,Indic-CM,24,12,110.32,numero
+C-1301,2021-09,Indic-CM,24,13,95.23,numero
+C-1301,2021-09,Indic-CM,24,14,87.84,numero
+C-1301,2021-09,Indic-CM,24,15,90.97,numero
+C-1301,2021-09,Indic-CM,24,16,87.88,numero
+C-1301,2021-09,Indic-CM,26,0,RENTABILIDAD,texto
+C-1301,2021-09,Indic-CM,26,9,RENTABILIDAD,texto
+C-1301,2021-09,Indic-CM,27,0,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2021-09,Indic-CM,27,1,5.0075905842982245,numero
+C-1301,2021-09,Indic-CM,27,2,4.881671210567816,numero
+C-1301,2021-09,Indic-CM,27,3,-26.590468120021114,numero
+C-1301,2021-09,Indic-CM,27,4,3.6028500549123494,numero
+C-1301,2021-09,Indic-CM,27,5,3.58884835594065,numero
+C-1301,2021-09,Indic-CM,27,6,5.871096731308416,numero
+C-1301,2021-09,Indic-CM,27,7,-12.052772153714471,numero
+C-1301,2021-09,Indic-CM,27,9,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2021-09,Indic-CM,27,10,4.882859138242614,numero
+C-1301,2021-09,Indic-CM,27,11,-32.06589133889225,numero
+C-1301,2021-09,Indic-CM,27,12,-32.53144974747743,numero
+C-1301,2021-09,Indic-CM,27,13,0.45873217062193755,numero
+C-1301,2021-09,Indic-CM,27,14,0.3635073989822149,numero
+C-1301,2021-09,Indic-CM,27,15,-34.585132870122266,numero
+C-1301,2021-09,Indic-CM,27,16,-0.36723383651977254,numero
+C-1301,2021-09,Indic-CM,28,0,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2021-09,Indic-CM,28,1,0.5728279283613632,numero
+C-1301,2021-09,Indic-CM,28,2,0.5547624324852896,numero
+C-1301,2021-09,Indic-CM,28,3,-3.3539524151644478,numero
+C-1301,2021-09,Indic-CM,28,4,0.3825574927291467,numero
+C-1301,2021-09,Indic-CM,28,5,0.5141979876151437,numero
+C-1301,2021-09,Indic-CM,28,6,0.9438417048081438,numero
+C-1301,2021-09,Indic-CM,28,7,-2.1355357911673907,numero
+C-1301,2021-09,Indic-CM,28,9,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2021-09,Indic-CM,28,10,0.486971556426378,numero
+C-1301,2021-09,Indic-CM,28,11,-2.304057843140987,numero
+C-1301,2021-09,Indic-CM,28,12,-3.683721259337558,numero
+C-1301,2021-09,Indic-CM,28,13,0.08272785203085728,numero
+C-1301,2021-09,Indic-CM,28,14,0.041274252893044844,numero
+C-1301,2021-09,Indic-CM,28,15,-5.397101611207155,numero
+C-1301,2021-09,Indic-CM,28,16,-0.04193621857004252,numero
+C-1301,2021-09,Indic-CM,30,0,LIQUIDEZ,texto
+C-1301,2021-09,Indic-CM,30,9,LIQUIDEZ,texto
+C-1301,2021-09,Indic-CM,31,0,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2021-09,Indic-CM,31,1,26.27,numero
+C-1301,2021-09,Indic-CM,31,2,25.54,numero
+C-1301,2021-09,Indic-CM,31,3,58.01,numero
+C-1301,2021-09,Indic-CM,31,4,28.24,numero
+C-1301,2021-09,Indic-CM,31,5,28.63,numero
+C-1301,2021-09,Indic-CM,31,6,36.27,numero
+C-1301,2021-09,Indic-CM,31,7,31.43,numero
+C-1301,2021-09,Indic-CM,31,9,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2021-09,Indic-CM,31,10,41.29,numero
+C-1301,2021-09,Indic-CM,31,11,21.38,numero
+C-1301,2021-09,Indic-CM,31,12,46.81,numero
+C-1301,2021-09,Indic-CM,31,13,30.79,numero
+C-1301,2021-09,Indic-CM,31,14,29.68,numero
+C-1301,2021-09,Indic-CM,31,15,50.22,numero
+C-1301,2021-09,Indic-CM,31,16,29.89,numero
+C-1301,2021-09,Indic-CM,32,0,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2021-09,Indic-CM,32,1,55.0,numero
+C-1301,2021-09,Indic-CM,32,2,78.51,numero
+C-1301,2021-09,Indic-CM,32,3,102.07,numero
+C-1301,2021-09,Indic-CM,32,4,106.09,numero
+C-1301,2021-09,Indic-CM,32,5,84.1,numero
+C-1301,2021-09,Indic-CM,32,6,175.96,numero
+C-1301,2021-09,Indic-CM,32,7,81.96,numero
+C-1301,2021-09,Indic-CM,32,9,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2021-09,Indic-CM,32,10,120.56,numero
+C-1301,2021-09,Indic-CM,32,11,113.95,numero
+C-1301,2021-09,Indic-CM,32,12,111.01,numero
+C-1301,2021-09,Indic-CM,32,13,90.62,numero
+C-1301,2021-09,Indic-CM,32,14,86.93,numero
+C-1301,2021-09,Indic-CM,32,15,86.41,numero
+C-1301,2021-09,Indic-CM,32,16,86.92,numero
+C-1301,2021-09,Indic-CM,33,0,Adeudos / Pasivo Total (%),texto
+C-1301,2021-09,Indic-CM,33,1,7.64,numero
+C-1301,2021-09,Indic-CM,33,2,9.85,numero
+C-1301,2021-09,Indic-CM,33,3,1.2,numero
+C-1301,2021-09,Indic-CM,33,4,11.07,numero
+C-1301,2021-09,Indic-CM,33,5,7.29,numero
+C-1301,2021-09,Indic-CM,33,6,8.04,numero
+C-1301,2021-09,Indic-CM,33,7,6.37,numero
+C-1301,2021-09,Indic-CM,33,9,Adeudos / Pasivo Total (%),texto
+C-1301,2021-09,Indic-CM,33,10,3.85,numero
+C-1301,2021-09,Indic-CM,33,11,6.38,numero
+C-1301,2021-09,Indic-CM,33,12,0.47,numero
+C-1301,2021-09,Indic-CM,33,13,1.92,numero
+C-1301,2021-09,Indic-CM,33,14,7.25,numero
+C-1301,2021-09,Indic-CM,33,15,4.5,numero
+C-1301,2021-09,Indic-CM,33,16,7.21,numero
+C-1301,2021-09,Indic-CM,35,0,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2021-09,Indic-CM,35,9,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2021-09,Indic-CM,36,0,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2021-09,Indic-CM,36,1,0.06915198331408795,numero
+C-1301,2021-09,Indic-CM,36,2,-0.7590313867265752,numero
+C-1301,2021-09,Indic-CM,36,3,-0.4349158851466089,numero
+C-1301,2021-09,Indic-CM,36,4,-0.020524477352517626,numero
+C-1301,2021-09,Indic-CM,36,5,0.06482763513656742,numero
+C-1301,2021-09,Indic-CM,36,6,-0.5219423221358842,numero
+C-1301,2021-09,Indic-CM,36,7,-5.615023575333978,numero
+C-1301,2021-09,Indic-CM,36,9,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2021-09,Indic-CM,36,10,1.105257350549665,numero
+C-1301,2021-09,Indic-CM,36,11,0.5087964971746755,numero
+C-1301,2021-09,Indic-CM,36,12,0.16654295572513433,numero
+C-1301,2021-09,Indic-CM,36,13,0.03722118637618092,numero
+C-1301,2021-09,Indic-CM,36,14,0.07623352885881757,numero
+C-1301,2021-09,Indic-CM,36,15,0.35671131005460427,numero
+C-1301,2021-09,Indic-CM,36,16,0.08051117028152692,numero
+C-1301,2021-09,Indic-CM,37,0,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2021-09,Indic-CM,37,9,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2021-09,Indic-CM,38,0,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2021-09,Indic-CM,38,9,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2021-09,Indic-CM,39,0,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto
+C-1301,2021-09,Indic-CM,39,9,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto
+C-1301,2021-09,Indic-CM,40,0,"** Un crédito se considera vencido cuando tiene más de 15 días de atraso para los créditos corporativos, a grandes y a medianas empresas; más de 30 días para los créditos a pequeñas y microempresas; y en el caso de los créditos hipotecarios",texto
+C-1301,2021-09,Indic-CM,40,9,"** Un crédito se considera vencido cuando tiene más de 15 días de atraso para los créditos corporativos, a grandes y a medianas empresas; más de 30 días para los créditos a pequeñas y microempresas; y en el caso de los créditos hipotecarios",texto
+C-1301,2021-09,Indic-CM,41,0,"  y de consumo, se considera vencida la cuota con más de 30 días de atraso y el saldo si se supera los 90 días.",texto
+C-1301,2021-09,Indic-CM,41,9,"  y de consumo, se considera vencida la cuota con más de 30 días de atraso y el saldo si se supera los 90 días.",texto

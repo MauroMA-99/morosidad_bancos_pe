@@ -1,0 +1,143 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1253,2016-08,CM,0,0,Flujo de Créditos Castigados por Tipo de Crédito y Caja Municipal,texto
+C-1253,2016-08,CM,1,0,2016-08-31,fecha
+C-1253,2016-08,CM,2,0,( En miles de Soles ),texto
+C-1253,2016-08,CM,4,0,Empresas,texto
+C-1253,2016-08,CM,4,1,FLUJO MENSUAL DE CASTIGOS,texto
+C-1253,2016-08,CM,4,8,Total,texto
+C-1253,2016-08,CM,5,1,Corporativos,texto
+C-1253,2016-08,CM,5,2,Grandes empresas,texto
+C-1253,2016-08,CM,5,3,Medianas empresas,texto
+C-1253,2016-08,CM,5,4,Pequeñas empresas,texto
+C-1253,2016-08,CM,5,5,Micro     empresas,texto
+C-1253,2016-08,CM,5,6,Consumo,texto
+C-1253,2016-08,CM,5,7,Hipotecarios,texto
+C-1253,2016-08,CM,7,0,CMAC Arequipa,texto
+C-1253,2016-08,CM,7,1,0.0,numero
+C-1253,2016-08,CM,7,2,0.0,numero
+C-1253,2016-08,CM,7,3,52.039730000000006,numero
+C-1253,2016-08,CM,7,4,6388.66187,numero
+C-1253,2016-08,CM,7,5,2323.05876,numero
+C-1253,2016-08,CM,7,6,1154.24201,numero
+C-1253,2016-08,CM,7,7,2.73569,numero
+C-1253,2016-08,CM,7,8,9920.73806,numero
+C-1253,2016-08,CM,8,0,CMAC Cusco,texto
+C-1253,2016-08,CM,8,1,0.0,numero
+C-1253,2016-08,CM,8,2,0.0,numero
+C-1253,2016-08,CM,8,3,0.0,numero
+C-1253,2016-08,CM,8,4,0.0,numero
+C-1253,2016-08,CM,8,5,0.0,numero
+C-1253,2016-08,CM,8,6,0.0,numero
+C-1253,2016-08,CM,8,7,0.0,numero
+C-1253,2016-08,CM,8,8,0.0,numero
+C-1253,2016-08,CM,9,0,CMAC Del Santa,texto
+C-1253,2016-08,CM,9,1,0.0,numero
+C-1253,2016-08,CM,9,2,0.0,numero
+C-1253,2016-08,CM,9,3,0.0,numero
+C-1253,2016-08,CM,9,4,0.0,numero
+C-1253,2016-08,CM,9,5,0.0,numero
+C-1253,2016-08,CM,9,6,0.0,numero
+C-1253,2016-08,CM,9,7,0.0,numero
+C-1253,2016-08,CM,9,8,0.0,numero
+C-1253,2016-08,CM,10,0,CMAC Huancayo,texto
+C-1253,2016-08,CM,10,1,0.0,numero
+C-1253,2016-08,CM,10,2,0.0,numero
+C-1253,2016-08,CM,10,3,0.0,numero
+C-1253,2016-08,CM,10,4,0.0,numero
+C-1253,2016-08,CM,10,5,0.0,numero
+C-1253,2016-08,CM,10,6,0.0,numero
+C-1253,2016-08,CM,10,7,0.0,numero
+C-1253,2016-08,CM,10,8,0.0,numero
+C-1253,2016-08,CM,11,0,CMAC Ica,texto
+C-1253,2016-08,CM,11,1,0.0,numero
+C-1253,2016-08,CM,11,2,0.0,numero
+C-1253,2016-08,CM,11,3,0.0,numero
+C-1253,2016-08,CM,11,4,0.0,numero
+C-1253,2016-08,CM,11,5,0.0,numero
+C-1253,2016-08,CM,11,6,0.0,numero
+C-1253,2016-08,CM,11,7,0.0,numero
+C-1253,2016-08,CM,11,8,0.0,numero
+C-1253,2016-08,CM,12,0,CMAC Maynas,texto
+C-1253,2016-08,CM,12,1,0.0,numero
+C-1253,2016-08,CM,12,2,0.0,numero
+C-1253,2016-08,CM,12,3,0.0,numero
+C-1253,2016-08,CM,12,4,0.0,numero
+C-1253,2016-08,CM,12,5,0.0,numero
+C-1253,2016-08,CM,12,6,0.0,numero
+C-1253,2016-08,CM,12,7,0.0,numero
+C-1253,2016-08,CM,12,8,0.0,numero
+C-1253,2016-08,CM,13,0,CMAC Paita,texto
+C-1253,2016-08,CM,13,1,0.0,numero
+C-1253,2016-08,CM,13,2,0.0,numero
+C-1253,2016-08,CM,13,3,32.51323,numero
+C-1253,2016-08,CM,13,4,5615.711,numero
+C-1253,2016-08,CM,13,5,3371.33689,numero
+C-1253,2016-08,CM,13,6,1676.6631,numero
+C-1253,2016-08,CM,13,7,0.0,numero
+C-1253,2016-08,CM,13,8,10696.22422,numero
+C-1253,2016-08,CM,14,0,CMAC Piura,texto
+C-1253,2016-08,CM,14,1,0.0,numero
+C-1253,2016-08,CM,14,2,0.0,numero
+C-1253,2016-08,CM,14,3,0.0,numero
+C-1253,2016-08,CM,14,4,97.84980999999999,numero
+C-1253,2016-08,CM,14,5,1029.04304,numero
+C-1253,2016-08,CM,14,6,69.09413,numero
+C-1253,2016-08,CM,14,7,0.0,numero
+C-1253,2016-08,CM,14,8,1195.98698,numero
+C-1253,2016-08,CM,15,0,CMAC Sullana,texto
+C-1253,2016-08,CM,15,1,0.0,numero
+C-1253,2016-08,CM,15,2,0.0,numero
+C-1253,2016-08,CM,15,3,0.0,numero
+C-1253,2016-08,CM,15,4,185.51379,numero
+C-1253,2016-08,CM,15,5,2767.5240299999996,numero
+C-1253,2016-08,CM,15,6,1407.79692,numero
+C-1253,2016-08,CM,15,7,0.0,numero
+C-1253,2016-08,CM,15,8,4360.834739999999,numero
+C-1253,2016-08,CM,16,0,CMAC Tacna,texto
+C-1253,2016-08,CM,16,1,0.0,numero
+C-1253,2016-08,CM,16,2,0.0,numero
+C-1253,2016-08,CM,16,3,0.0,numero
+C-1253,2016-08,CM,16,4,0.0,numero
+C-1253,2016-08,CM,16,5,0.0,numero
+C-1253,2016-08,CM,16,6,0.0,numero
+C-1253,2016-08,CM,16,7,0.0,numero
+C-1253,2016-08,CM,16,8,0.0,numero
+C-1253,2016-08,CM,17,0,CMAC Trujillo,texto
+C-1253,2016-08,CM,17,1,0.0,numero
+C-1253,2016-08,CM,17,2,0.0,numero
+C-1253,2016-08,CM,17,3,0.0,numero
+C-1253,2016-08,CM,17,4,0.0,numero
+C-1253,2016-08,CM,17,5,0.0,numero
+C-1253,2016-08,CM,17,6,0.0,numero
+C-1253,2016-08,CM,17,7,0.0,numero
+C-1253,2016-08,CM,17,8,0.0,numero
+C-1253,2016-08,CM,19,0,TOTAL CAJAS MUNICIPALES DE AHORRO Y CRÉDITO,texto
+C-1253,2016-08,CM,19,1,0.0,numero
+C-1253,2016-08,CM,19,2,0.0,numero
+C-1253,2016-08,CM,19,3,84.55296000000001,numero
+C-1253,2016-08,CM,19,4,12287.73647,numero
+C-1253,2016-08,CM,19,5,9490.962720000001,numero
+C-1253,2016-08,CM,19,6,4307.79616,numero
+C-1253,2016-08,CM,19,7,2.73569,numero
+C-1253,2016-08,CM,19,8,26173.784,numero
+C-1253,2016-08,CM,20,0,CMCP Lima,texto
+C-1253,2016-08,CM,20,1,0.0,numero
+C-1253,2016-08,CM,20,2,0.0,numero
+C-1253,2016-08,CM,20,3,0.0,numero
+C-1253,2016-08,CM,20,4,255.57614,numero
+C-1253,2016-08,CM,20,5,136.09551000000002,numero
+C-1253,2016-08,CM,20,6,268.3606,numero
+C-1253,2016-08,CM,20,7,0.0,numero
+C-1253,2016-08,CM,20,8,660.03225,numero
+C-1253,2016-08,CM,22,0,TOTAL CAJAS MUNICIPALES,texto
+C-1253,2016-08,CM,22,1,0.0,numero
+C-1253,2016-08,CM,22,2,0.0,numero
+C-1253,2016-08,CM,22,3,84.55296000000001,numero
+C-1253,2016-08,CM,22,4,12543.312609999999,numero
+C-1253,2016-08,CM,22,5,9627.05823,numero
+C-1253,2016-08,CM,22,6,4576.15676,numero
+C-1253,2016-08,CM,22,7,2.73569,numero
+C-1253,2016-08,CM,22,8,26833.81625,numero
+C-1253,2016-08,CM,24,0,"Nota: Información obtenida del Reporte N°. 25, Información de Tranferencias de Cartera Crediticia, de Castigos y Condonaciones de Créditos.",texto
+C-1253,2016-08,CM,25,0,"Las definiciones de los tipos de crédito se encuentran en el Numeral 4 del Capítulo I del Reglamento para la Evaluación y Clasificación del Deudor y la Exigencia de Provisiones, aprobado mediante Resolución SBS N° 11356-2008.",texto
+C-1253,2016-08,CM,26,0,http://intranet1.sbs.gob.pe/idxall/seguros/doc/resolucion/11356-2008.r.doc,texto

@@ -1,0 +1,2 @@
+# los CSV tienen saltos de línea dentro de algunas celdas: git no debe tocarlos
+landing/** -text

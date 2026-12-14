@@ -1,0 +1,143 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1253,2022-08,CM,0,0,Flujo de Créditos Castigados por Tipo de Crédito y Caja Municipal,texto
+C-1253,2022-08,CM,1,0,2022-08-31,fecha
+C-1253,2022-08,CM,2,0,( En miles de Soles ),texto
+C-1253,2022-08,CM,4,0,Empresas,texto
+C-1253,2022-08,CM,4,1,FLUJO MENSUAL DE CASTIGOS,texto
+C-1253,2022-08,CM,4,8,Total,texto
+C-1253,2022-08,CM,5,1,Corporativos,texto
+C-1253,2022-08,CM,5,2,Grandes empresas,texto
+C-1253,2022-08,CM,5,3,Medianas empresas,texto
+C-1253,2022-08,CM,5,4,Pequeñas empresas,texto
+C-1253,2022-08,CM,5,5,Micro     empresas,texto
+C-1253,2022-08,CM,5,6,Consumo,texto
+C-1253,2022-08,CM,5,7,Hipotecarios,texto
+C-1253,2022-08,CM,7,0,CMAC Arequipa,texto
+C-1253,2022-08,CM,7,1,0.0,numero
+C-1253,2022-08,CM,7,2,0.0,numero
+C-1253,2022-08,CM,7,3,0.0,numero
+C-1253,2022-08,CM,7,4,0.0,numero
+C-1253,2022-08,CM,7,5,0.0,numero
+C-1253,2022-08,CM,7,6,0.0,numero
+C-1253,2022-08,CM,7,7,0.0,numero
+C-1253,2022-08,CM,7,8,0.0,numero
+C-1253,2022-08,CM,8,0,CMAC Cusco,texto
+C-1253,2022-08,CM,8,1,0.0,numero
+C-1253,2022-08,CM,8,2,0.0,numero
+C-1253,2022-08,CM,8,3,0.0,numero
+C-1253,2022-08,CM,8,4,0.0,numero
+C-1253,2022-08,CM,8,5,0.0,numero
+C-1253,2022-08,CM,8,6,0.0,numero
+C-1253,2022-08,CM,8,7,0.0,numero
+C-1253,2022-08,CM,8,8,0.0,numero
+C-1253,2022-08,CM,9,0,CMAC Del Santa,texto
+C-1253,2022-08,CM,9,1,0.0,numero
+C-1253,2022-08,CM,9,2,0.0,numero
+C-1253,2022-08,CM,9,3,0.0,numero
+C-1253,2022-08,CM,9,4,0.0,numero
+C-1253,2022-08,CM,9,5,0.0,numero
+C-1253,2022-08,CM,9,6,0.0,numero
+C-1253,2022-08,CM,9,7,0.0,numero
+C-1253,2022-08,CM,9,8,0.0,numero
+C-1253,2022-08,CM,10,0,CMAC Huancayo,texto
+C-1253,2022-08,CM,10,1,0.0,numero
+C-1253,2022-08,CM,10,2,0.0,numero
+C-1253,2022-08,CM,10,3,0.0,numero
+C-1253,2022-08,CM,10,4,2103.56345,numero
+C-1253,2022-08,CM,10,5,8017.16252,numero
+C-1253,2022-08,CM,10,6,4575.926219999999,numero
+C-1253,2022-08,CM,10,7,0.0,numero
+C-1253,2022-08,CM,10,8,14696.652189999999,numero
+C-1253,2022-08,CM,11,0,CMAC Ica,texto
+C-1253,2022-08,CM,11,1,0.0,numero
+C-1253,2022-08,CM,11,2,0.0,numero
+C-1253,2022-08,CM,11,3,0.0,numero
+C-1253,2022-08,CM,11,4,0.0,numero
+C-1253,2022-08,CM,11,5,0.0,numero
+C-1253,2022-08,CM,11,6,0.0,numero
+C-1253,2022-08,CM,11,7,0.0,numero
+C-1253,2022-08,CM,11,8,0.0,numero
+C-1253,2022-08,CM,12,0,CMAC Maynas,texto
+C-1253,2022-08,CM,12,1,0.0,numero
+C-1253,2022-08,CM,12,2,0.0,numero
+C-1253,2022-08,CM,12,3,0.0,numero
+C-1253,2022-08,CM,12,4,0.0,numero
+C-1253,2022-08,CM,12,5,0.0,numero
+C-1253,2022-08,CM,12,6,0.0,numero
+C-1253,2022-08,CM,12,7,0.0,numero
+C-1253,2022-08,CM,12,8,0.0,numero
+C-1253,2022-08,CM,13,0,CMAC Paita,texto
+C-1253,2022-08,CM,13,1,0.0,numero
+C-1253,2022-08,CM,13,2,0.0,numero
+C-1253,2022-08,CM,13,3,0.0,numero
+C-1253,2022-08,CM,13,4,0.0,numero
+C-1253,2022-08,CM,13,5,0.0,numero
+C-1253,2022-08,CM,13,6,0.0,numero
+C-1253,2022-08,CM,13,7,0.0,numero
+C-1253,2022-08,CM,13,8,0.0,numero
+C-1253,2022-08,CM,14,0,CMAC Piura,texto
+C-1253,2022-08,CM,14,1,0.0,numero
+C-1253,2022-08,CM,14,2,0.0,numero
+C-1253,2022-08,CM,14,3,79.18249,numero
+C-1253,2022-08,CM,14,4,9743.0906,numero
+C-1253,2022-08,CM,14,5,4744.08956,numero
+C-1253,2022-08,CM,14,6,3650.14393,numero
+C-1253,2022-08,CM,14,7,0.1,numero
+C-1253,2022-08,CM,14,8,18216.60658,numero
+C-1253,2022-08,CM,15,0,CMAC Sullana,texto
+C-1253,2022-08,CM,15,1,0.0,numero
+C-1253,2022-08,CM,15,2,0.0,numero
+C-1253,2022-08,CM,15,3,0.0,numero
+C-1253,2022-08,CM,15,4,0.0,numero
+C-1253,2022-08,CM,15,5,0.0,numero
+C-1253,2022-08,CM,15,6,0.0,numero
+C-1253,2022-08,CM,15,7,0.0,numero
+C-1253,2022-08,CM,15,8,0.0,numero
+C-1253,2022-08,CM,16,0,CMAC Tacna,texto
+C-1253,2022-08,CM,16,1,0.0,numero
+C-1253,2022-08,CM,16,2,0.0,numero
+C-1253,2022-08,CM,16,3,0.0,numero
+C-1253,2022-08,CM,16,4,0.0,numero
+C-1253,2022-08,CM,16,5,0.0,numero
+C-1253,2022-08,CM,16,6,0.0,numero
+C-1253,2022-08,CM,16,7,0.0,numero
+C-1253,2022-08,CM,16,8,0.0,numero
+C-1253,2022-08,CM,17,0,CMAC Trujillo,texto
+C-1253,2022-08,CM,17,1,0.0,numero
+C-1253,2022-08,CM,17,2,0.0,numero
+C-1253,2022-08,CM,17,3,0.0,numero
+C-1253,2022-08,CM,17,4,2402.05682,numero
+C-1253,2022-08,CM,17,5,625.31588,numero
+C-1253,2022-08,CM,17,6,463.24627000000004,numero
+C-1253,2022-08,CM,17,7,0.0,numero
+C-1253,2022-08,CM,17,8,3490.61897,numero
+C-1253,2022-08,CM,19,0,TOTAL CAJAS MUNICIPALES DE AHORRO Y CRÉDITO,texto
+C-1253,2022-08,CM,19,1,0.0,numero
+C-1253,2022-08,CM,19,2,0.0,numero
+C-1253,2022-08,CM,19,3,79.18249,numero
+C-1253,2022-08,CM,19,4,14248.710869999999,numero
+C-1253,2022-08,CM,19,5,13386.56796,numero
+C-1253,2022-08,CM,19,6,8689.31642,numero
+C-1253,2022-08,CM,19,7,0.1,numero
+C-1253,2022-08,CM,19,8,36403.877739999996,numero
+C-1253,2022-08,CM,20,0,CMCP Lima,texto
+C-1253,2022-08,CM,20,1,0.0,numero
+C-1253,2022-08,CM,20,2,0.0,numero
+C-1253,2022-08,CM,20,3,0.0,numero
+C-1253,2022-08,CM,20,4,0.0,numero
+C-1253,2022-08,CM,20,5,0.0,numero
+C-1253,2022-08,CM,20,6,0.0,numero
+C-1253,2022-08,CM,20,7,0.0,numero
+C-1253,2022-08,CM,20,8,0.0,numero
+C-1253,2022-08,CM,22,0,TOTAL CAJAS MUNICIPALES,texto
+C-1253,2022-08,CM,22,1,0.0,numero
+C-1253,2022-08,CM,22,2,0.0,numero
+C-1253,2022-08,CM,22,3,79.18249,numero
+C-1253,2022-08,CM,22,4,14248.710869999999,numero
+C-1253,2022-08,CM,22,5,13386.56796,numero
+C-1253,2022-08,CM,22,6,8689.31642,numero
+C-1253,2022-08,CM,22,7,0.1,numero
+C-1253,2022-08,CM,22,8,36403.877739999996,numero
+C-1253,2022-08,CM,24,0,"Nota: Información obtenida del Reporte N°. 25, Información de Tranferencias de Cartera Crediticia, de Castigos y Condonaciones de Créditos.",texto
+C-1253,2022-08,CM,25,0,"Las definiciones de los tipos de crédito se encuentran en el Numeral 4 del Capítulo I del Reglamento para la Evaluación y Clasificación del Deudor y la Exigencia de Provisiones, aprobado mediante Resolución SBS N° 11356-2008.",texto
+C-1253,2022-08,CM,26,0,http://intranet1.sbs.gob.pe/idxall/seguros/doc/resolucion/11356-2008.r.doc,texto

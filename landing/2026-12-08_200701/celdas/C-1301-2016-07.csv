@@ -1,0 +1,363 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1301,2016-07,Indic-CM,0,0,Actualizado al 07/11/2016,texto
+C-1301,2016-07,Indic-CM,1,0,Indicadores Financieros por Caja Municipal,texto
+C-1301,2016-07,Indic-CM,1,9,Indicadores Financieros por Caja Municipal,texto
+C-1301,2016-07,Indic-CM,2,0,2016-07-31,fecha
+C-1301,2016-07,Indic-CM,2,9,2016-07-31,fecha
+C-1301,2016-07,Indic-CM,4,1,CMAC                      Arequipa,texto
+C-1301,2016-07,Indic-CM,4,2,CMAC                      Cusco,texto
+C-1301,2016-07,Indic-CM,4,3,CMAC Del Santa,texto
+C-1301,2016-07,Indic-CM,4,4,CMAC Huancayo,texto
+C-1301,2016-07,Indic-CM,4,5,"CMAC 
+Ica ",texto
+C-1301,2016-07,Indic-CM,4,6,CMAC                           Maynas,texto
+C-1301,2016-07,Indic-CM,4,7,CMAC                          Paita,texto
+C-1301,2016-07,Indic-CM,4,10,CMAC                            Piura,texto
+C-1301,2016-07,Indic-CM,4,11,CMAC                            Sullana,texto
+C-1301,2016-07,Indic-CM,4,12,"CMAC 
+Tacna",texto
+C-1301,2016-07,Indic-CM,4,13,CMAC                            Trujillo,texto
+C-1301,2016-07,Indic-CM,4,14,"TOTAL
+CMAC",texto
+C-1301,2016-07,Indic-CM,4,15,"CMCP
+Lima",texto
+C-1301,2016-07,Indic-CM,4,16,"TOTAL
+CM",texto
+C-1301,2016-07,Indic-CM,6,0,SOLVENCIA,texto
+C-1301,2016-07,Indic-CM,6,9,SOLVENCIA,texto
+C-1301,2016-07,Indic-CM,7,0,Ratio de Capital Global,texto
+C-1301,2016-07,Indic-CM,7,1,14.6,numero
+C-1301,2016-07,Indic-CM,7,2,14.76,numero
+C-1301,2016-07,Indic-CM,7,3,14.02,numero
+C-1301,2016-07,Indic-CM,7,4,15.62,numero
+C-1301,2016-07,Indic-CM,7,5,16.38,numero
+C-1301,2016-07,Indic-CM,7,6,17.22,numero
+C-1301,2016-07,Indic-CM,7,7,14.92,numero
+C-1301,2016-07,Indic-CM,7,9,Ratio de Capital Global,texto
+C-1301,2016-07,Indic-CM,7,10,16.35,numero
+C-1301,2016-07,Indic-CM,7,11,13.98,numero
+C-1301,2016-07,Indic-CM,7,12,16.02,numero
+C-1301,2016-07,Indic-CM,7,13,20.33,numero
+C-1301,2016-07,Indic-CM,7,14,15.684663189690554,numero
+C-1301,2016-07,Indic-CM,7,15,14.25,numero
+C-1301,2016-07,Indic-CM,7,16,15.627445058310075,numero
+C-1301,2016-07,Indic-CM,8,0,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2016-07,Indic-CM,8,1,8.64,numero
+C-1301,2016-07,Indic-CM,8,2,6.66,numero
+C-1301,2016-07,Indic-CM,8,3,6.2,numero
+C-1301,2016-07,Indic-CM,8,4,6.87,numero
+C-1301,2016-07,Indic-CM,8,5,6.34,numero
+C-1301,2016-07,Indic-CM,8,6,5.33,numero
+C-1301,2016-07,Indic-CM,8,7,5.42,numero
+C-1301,2016-07,Indic-CM,8,9,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2016-07,Indic-CM,8,10,7.42,numero
+C-1301,2016-07,Indic-CM,8,11,10.32,numero
+C-1301,2016-07,Indic-CM,8,12,6.07,numero
+C-1301,2016-07,Indic-CM,8,13,4.19,numero
+C-1301,2016-07,Indic-CM,8,14,7.07,numero
+C-1301,2016-07,Indic-CM,8,15,5.2,numero
+C-1301,2016-07,Indic-CM,8,16,7.0,numero
+C-1301,2016-07,Indic-CM,10,0,CALIDAD DE ACTIVOS *,texto
+C-1301,2016-07,Indic-CM,10,9,CALIDAD DE ACTIVOS *,texto
+C-1301,2016-07,Indic-CM,11,0,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2016-07,Indic-CM,11,1,5.43,numero
+C-1301,2016-07,Indic-CM,11,2,5.4,numero
+C-1301,2016-07,Indic-CM,11,3,15.61,numero
+C-1301,2016-07,Indic-CM,11,4,3.73,numero
+C-1301,2016-07,Indic-CM,11,5,9.12,numero
+C-1301,2016-07,Indic-CM,11,6,6.87,numero
+C-1301,2016-07,Indic-CM,11,7,17.36,numero
+C-1301,2016-07,Indic-CM,11,9,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2016-07,Indic-CM,11,10,7.35,numero
+C-1301,2016-07,Indic-CM,11,11,5.36,numero
+C-1301,2016-07,Indic-CM,11,12,8.75,numero
+C-1301,2016-07,Indic-CM,11,13,7.57,numero
+C-1301,2016-07,Indic-CM,11,14,6.19,numero
+C-1301,2016-07,Indic-CM,11,15,13.81,numero
+C-1301,2016-07,Indic-CM,11,16,6.39,numero
+C-1301,2016-07,Indic-CM,12,0,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2016-07,Indic-CM,12,1,3.9343638563232175,numero
+C-1301,2016-07,Indic-CM,12,2,4.246193504342035,numero
+C-1301,2016-07,Indic-CM,12,3,13.977108918558928,numero
+C-1301,2016-07,Indic-CM,12,4,3.1141591063847356,numero
+C-1301,2016-07,Indic-CM,12,5,7.673870905865901,numero
+C-1301,2016-07,Indic-CM,12,6,5.728805920948762,numero
+C-1301,2016-07,Indic-CM,12,7,15.039508493653647,numero
+C-1301,2016-07,Indic-CM,12,9,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2016-07,Indic-CM,12,10,4.795587803740562,numero
+C-1301,2016-07,Indic-CM,12,11,3.8552178469025784,numero
+C-1301,2016-07,Indic-CM,12,12,7.3362170024718925,numero
+C-1301,2016-07,Indic-CM,12,13,6.331979168494371,numero
+C-1301,2016-07,Indic-CM,12,14,4.739760804150821,numero
+C-1301,2016-07,Indic-CM,12,15,10.572073040464849,numero
+C-1301,2016-07,Indic-CM,12,16,4.888737529767331,numero
+C-1301,2016-07,Indic-CM,13,0,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2016-07,Indic-CM,13,1,5.28,numero
+C-1301,2016-07,Indic-CM,13,2,5.2,numero
+C-1301,2016-07,Indic-CM,13,3,15.01,numero
+C-1301,2016-07,Indic-CM,13,4,3.64,numero
+C-1301,2016-07,Indic-CM,13,5,9.04,numero
+C-1301,2016-07,Indic-CM,13,6,6.65,numero
+C-1301,2016-07,Indic-CM,13,7,17.11,numero
+C-1301,2016-07,Indic-CM,13,9,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2016-07,Indic-CM,13,10,5.5,numero
+C-1301,2016-07,Indic-CM,13,11,5.3,numero
+C-1301,2016-07,Indic-CM,13,12,8.05,numero
+C-1301,2016-07,Indic-CM,13,13,7.45,numero
+C-1301,2016-07,Indic-CM,13,14,5.79,numero
+C-1301,2016-07,Indic-CM,13,15,12.05,numero
+C-1301,2016-07,Indic-CM,13,16,5.95,numero
+C-1301,2016-07,Indic-CM,14,0,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2016-07,Indic-CM,14,1,9.29,numero
+C-1301,2016-07,Indic-CM,14,2,11.31,numero
+C-1301,2016-07,Indic-CM,14,3,41.14,numero
+C-1301,2016-07,Indic-CM,14,4,11.17,numero
+C-1301,2016-07,Indic-CM,14,5,20.15,numero
+C-1301,2016-07,Indic-CM,14,6,15.46,numero
+C-1301,2016-07,Indic-CM,14,7,85.64,numero
+C-1301,2016-07,Indic-CM,14,9,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2016-07,Indic-CM,14,10,34.95,numero
+C-1301,2016-07,Indic-CM,14,11,7.99,numero
+C-1301,2016-07,Indic-CM,14,12,18.45,numero
+C-1301,2016-07,Indic-CM,14,13,15.03,numero
+C-1301,2016-07,Indic-CM,14,14,18.35,numero
+C-1301,2016-07,Indic-CM,14,15,41.14,numero
+C-1301,2016-07,Indic-CM,14,16,19.43,numero
+C-1301,2016-07,Indic-CM,15,0,Provisiones / Créditos Atrasados (%),texto
+C-1301,2016-07,Indic-CM,15,1,168.78,numero
+C-1301,2016-07,Indic-CM,15,2,133.56,numero
+C-1301,2016-07,Indic-CM,15,3,102.13,numero
+C-1301,2016-07,Indic-CM,15,4,144.6,numero
+C-1301,2016-07,Indic-CM,15,5,124.31,numero
+C-1301,2016-07,Indic-CM,15,6,140.25,numero
+C-1301,2016-07,Indic-CM,15,7,96.65,numero
+C-1301,2016-07,Indic-CM,15,9,Provisiones / Créditos Atrasados (%),texto
+C-1301,2016-07,Indic-CM,15,10,95.86,numero
+C-1301,2016-07,Indic-CM,15,11,131.61,numero
+C-1301,2016-07,Indic-CM,15,12,101.61,numero
+C-1301,2016-07,Indic-CM,15,13,137.01,numero
+C-1301,2016-07,Indic-CM,15,14,131.15,numero
+C-1301,2016-07,Indic-CM,15,15,88.06,numero
+C-1301,2016-07,Indic-CM,15,16,128.77,numero
+C-1301,2016-07,Indic-CM,16,0,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2016-07,Indic-CM,16,1,7.41,numero
+C-1301,2016-07,Indic-CM,16,2,6.82,numero
+C-1301,2016-07,Indic-CM,16,3,18.15,numero
+C-1301,2016-07,Indic-CM,16,4,4.91,numero
+C-1301,2016-07,Indic-CM,16,5,9.83,numero
+C-1301,2016-07,Indic-CM,16,6,10.86,numero
+C-1301,2016-07,Indic-CM,16,7,21.25,numero
+C-1301,2016-07,Indic-CM,16,9,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2016-07,Indic-CM,16,10,8.6,numero
+C-1301,2016-07,Indic-CM,16,11,7.6,numero
+C-1301,2016-07,Indic-CM,16,12,10.26,numero
+C-1301,2016-07,Indic-CM,16,13,9.01,numero
+C-1301,2016-07,Indic-CM,16,14,7.87,numero
+C-1301,2016-07,Indic-CM,16,15,14.65,numero
+C-1301,2016-07,Indic-CM,16,16,8.04,numero
+C-1301,2016-07,Indic-CM,18,0,EFICIENCIA Y GESTIÓN,texto
+C-1301,2016-07,Indic-CM,18,9,EFICIENCIA Y GESTIÓN,texto
+C-1301,2016-07,Indic-CM,19,0,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2016-07,Indic-CM,19,1,8.970496603124364,numero
+C-1301,2016-07,Indic-CM,19,2,6.601206633691245,numero
+C-1301,2016-07,Indic-CM,19,3,15.62545069142686,numero
+C-1301,2016-07,Indic-CM,19,4,10.481034986252686,numero
+C-1301,2016-07,Indic-CM,19,5,11.703926552487228,numero
+C-1301,2016-07,Indic-CM,19,6,12.261849021047185,numero
+C-1301,2016-07,Indic-CM,19,7,14.122945651155758,numero
+C-1301,2016-07,Indic-CM,19,9,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2016-07,Indic-CM,19,10,11.845378058659408,numero
+C-1301,2016-07,Indic-CM,19,11,10.00942137813767,numero
+C-1301,2016-07,Indic-CM,19,12,8.78108996983916,numero
+C-1301,2016-07,Indic-CM,19,13,10.914833627653884,numero
+C-1301,2016-07,Indic-CM,19,14,9.856489579446507,numero
+C-1301,2016-07,Indic-CM,19,15,12.78561122722069,numero
+C-1301,2016-07,Indic-CM,19,16,9.9422485773733,numero
+C-1301,2016-07,Indic-CM,20,0,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2016-07,Indic-CM,20,1,57.532919114865614,numero
+C-1301,2016-07,Indic-CM,20,2,57.647449005553,numero
+C-1301,2016-07,Indic-CM,20,3,79.50888281837646,numero
+C-1301,2016-07,Indic-CM,20,4,63.11256257093556,numero
+C-1301,2016-07,Indic-CM,20,5,65.2300165283129,numero
+C-1301,2016-07,Indic-CM,20,6,72.01128078740157,numero
+C-1301,2016-07,Indic-CM,20,7,78.808453043282,numero
+C-1301,2016-07,Indic-CM,20,9,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2016-07,Indic-CM,20,10,66.47745743988204,numero
+C-1301,2016-07,Indic-CM,20,11,63.4780053545687,numero
+C-1301,2016-07,Indic-CM,20,12,64.02368634811715,numero
+C-1301,2016-07,Indic-CM,20,13,61.48372005658436,numero
+C-1301,2016-07,Indic-CM,20,14,62.428652774358994,numero
+C-1301,2016-07,Indic-CM,20,15,77.49075355469026,numero
+C-1301,2016-07,Indic-CM,20,16,62.89202481508006,numero
+C-1301,2016-07,Indic-CM,21,0,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2016-07,Indic-CM,21,1,18.91382487769788,numero
+C-1301,2016-07,Indic-CM,21,2,17.019735143771754,numero
+C-1301,2016-07,Indic-CM,21,3,22.569082728434275,numero
+C-1301,2016-07,Indic-CM,21,4,20.721184490116194,numero
+C-1301,2016-07,Indic-CM,21,5,19.645473590614817,numero
+C-1301,2016-07,Indic-CM,21,6,20.97447958478339,numero
+C-1301,2016-07,Indic-CM,21,7,25.27713114409313,numero
+C-1301,2016-07,Indic-CM,21,9,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2016-07,Indic-CM,21,10,18.44343289365892,numero
+C-1301,2016-07,Indic-CM,21,11,19.043761659721923,numero
+C-1301,2016-07,Indic-CM,21,12,17.175786272802064,numero
+C-1301,2016-07,Indic-CM,21,13,18.83652114971031,numero
+C-1301,2016-07,Indic-CM,21,14,18.966234934764,numero
+C-1301,2016-07,Indic-CM,21,15,22.080888189811432,numero
+C-1301,2016-07,Indic-CM,21,16,19.053263263193656,numero
+C-1301,2016-07,Indic-CM,22,0,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2016-07,Indic-CM,22,1,1071.7748241586908,numero
+C-1301,2016-07,Indic-CM,22,2,1277.2873815276805,numero
+C-1301,2016-07,Indic-CM,22,3,528.5161909433962,numero
+C-1301,2016-07,Indic-CM,22,4,1050.175085031056,numero
+C-1301,2016-07,Indic-CM,22,5,825.6272828745432,numero
+C-1301,2016-07,Indic-CM,22,6,706.1425647121536,numero
+C-1301,2016-07,Indic-CM,22,7,622.9462252895753,numero
+C-1301,2016-07,Indic-CM,22,9,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2016-07,Indic-CM,22,10,927.3732654715378,numero
+C-1301,2016-07,Indic-CM,22,11,1020.1197351712811,numero
+C-1301,2016-07,Indic-CM,22,12,970.5903673023256,numero
+C-1301,2016-07,Indic-CM,22,13,844.2332323700494,numero
+C-1301,2016-07,Indic-CM,22,14,988.9567491278804,numero
+C-1301,2016-07,Indic-CM,22,15,846.7398545415778,numero
+C-1301,2016-07,Indic-CM,22,16,984.7320389960729,numero
+C-1301,2016-07,Indic-CM,23,0,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2016-07,Indic-CM,23,1,27771.8292436,numero
+C-1301,2016-07,Indic-CM,23,2,23671.28692779221,numero
+C-1301,2016-07,Indic-CM,23,3,10773.599276923078,numero
+C-1301,2016-07,Indic-CM,23,4,20933.490028285712,numero
+C-1301,2016-07,Indic-CM,23,5,17380.51280102564,numero
+C-1301,2016-07,Indic-CM,23,6,20698.803928125002,numero
+C-1301,2016-07,Indic-CM,23,7,11524.505167857142,numero
+C-1301,2016-07,Indic-CM,23,9,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2016-07,Indic-CM,23,10,19491.398811785715,numero
+C-1301,2016-07,Indic-CM,23,11,28985.002075333334,numero
+C-1301,2016-07,Indic-CM,23,12,20867.692897,numero
+C-1301,2016-07,Indic-CM,23,13,18948.345882083333,numero
+C-1301,2016-07,Indic-CM,23,14,22344.879704852505,numero
+C-1301,2016-07,Indic-CM,23,15,9928.0247945,numero
+C-1301,2016-07,Indic-CM,23,16,21653.132913189416,numero
+C-1301,2016-07,Indic-CM,24,0,Depósitos/ Créditos Directos (%),texto
+C-1301,2016-07,Indic-CM,24,1,99.23,numero
+C-1301,2016-07,Indic-CM,24,2,96.08,numero
+C-1301,2016-07,Indic-CM,24,3,122.96,numero
+C-1301,2016-07,Indic-CM,24,4,82.93,numero
+C-1301,2016-07,Indic-CM,24,5,96.36,numero
+C-1301,2016-07,Indic-CM,24,6,100.49,numero
+C-1301,2016-07,Indic-CM,24,7,103.8,numero
+C-1301,2016-07,Indic-CM,24,9,Depósitos/ Créditos Directos (%),texto
+C-1301,2016-07,Indic-CM,24,10,113.28,numero
+C-1301,2016-07,Indic-CM,24,11,94.13,numero
+C-1301,2016-07,Indic-CM,24,12,106.15,numero
+C-1301,2016-07,Indic-CM,24,13,101.14,numero
+C-1301,2016-07,Indic-CM,24,14,98.4,numero
+C-1301,2016-07,Indic-CM,24,15,103.53,numero
+C-1301,2016-07,Indic-CM,24,16,98.53,numero
+C-1301,2016-07,Indic-CM,26,0,RENTABILIDAD,texto
+C-1301,2016-07,Indic-CM,26,9,RENTABILIDAD,texto
+C-1301,2016-07,Indic-CM,27,0,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2016-07,Indic-CM,27,1,22.19387027965972,numero
+C-1301,2016-07,Indic-CM,27,2,15.42180176247123,numero
+C-1301,2016-07,Indic-CM,27,3,-2.5659342917449783,numero
+C-1301,2016-07,Indic-CM,27,4,21.83829516023847,numero
+C-1301,2016-07,Indic-CM,27,5,14.164780107433126,numero
+C-1301,2016-07,Indic-CM,27,6,5.858255508906521,numero
+C-1301,2016-07,Indic-CM,27,7,-6.012130622993118,numero
+C-1301,2016-07,Indic-CM,27,9,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2016-07,Indic-CM,27,10,13.514232781735302,numero
+C-1301,2016-07,Indic-CM,27,11,13.534778848159648,numero
+C-1301,2016-07,Indic-CM,27,12,4.991988733475932,numero
+C-1301,2016-07,Indic-CM,27,13,10.152369000231573,numero
+C-1301,2016-07,Indic-CM,27,14,15.079223945573695,numero
+C-1301,2016-07,Indic-CM,27,15,-4.986067027342937,numero
+C-1301,2016-07,Indic-CM,27,16,14.490554927194616,numero
+C-1301,2016-07,Indic-CM,28,0,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2016-07,Indic-CM,28,1,2.537179401471274,numero
+C-1301,2016-07,Indic-CM,28,2,2.3904549857890602,numero
+C-1301,2016-07,Indic-CM,28,3,-0.3369664489557536,numero
+C-1301,2016-07,Indic-CM,28,4,3.3059464214994763,numero
+C-1301,2016-07,Indic-CM,28,5,2.2162823496713413,numero
+C-1301,2016-07,Indic-CM,28,6,0.948007507027278,numero
+C-1301,2016-07,Indic-CM,28,7,-0.8909665506637708,numero
+C-1301,2016-07,Indic-CM,28,9,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2016-07,Indic-CM,28,10,1.7224342212664199,numero
+C-1301,2016-07,Indic-CM,28,11,1.4725987353441499,numero
+C-1301,2016-07,Indic-CM,28,12,0.7216253270174804,numero
+C-1301,2016-07,Indic-CM,28,13,2.021935045643672,numero
+C-1301,2016-07,Indic-CM,28,14,2.08129024222215,numero
+C-1301,2016-07,Indic-CM,28,15,-0.643644414148462,numero
+C-1301,2016-07,Indic-CM,28,16,1.995986798356623,numero
+C-1301,2016-07,Indic-CM,30,0,LIQUIDEZ,texto
+C-1301,2016-07,Indic-CM,30,9,LIQUIDEZ,texto
+C-1301,2016-07,Indic-CM,31,0,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2016-07,Indic-CM,31,1,28.06,numero
+C-1301,2016-07,Indic-CM,31,2,21.48,numero
+C-1301,2016-07,Indic-CM,31,3,41.11,numero
+C-1301,2016-07,Indic-CM,31,4,28.96,numero
+C-1301,2016-07,Indic-CM,31,5,37.5,numero
+C-1301,2016-07,Indic-CM,31,6,44.94,numero
+C-1301,2016-07,Indic-CM,31,7,37.47,numero
+C-1301,2016-07,Indic-CM,31,9,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2016-07,Indic-CM,31,10,29.56,numero
+C-1301,2016-07,Indic-CM,31,11,17.96,numero
+C-1301,2016-07,Indic-CM,31,12,26.21,numero
+C-1301,2016-07,Indic-CM,31,13,35.43,numero
+C-1301,2016-07,Indic-CM,31,14,27.68,numero
+C-1301,2016-07,Indic-CM,31,15,25.44,numero
+C-1301,2016-07,Indic-CM,31,16,27.63,numero
+C-1301,2016-07,Indic-CM,32,0,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2016-07,Indic-CM,32,1,52.25,numero
+C-1301,2016-07,Indic-CM,32,2,54.72,numero
+C-1301,2016-07,Indic-CM,32,3,79.35,numero
+C-1301,2016-07,Indic-CM,32,4,96.36,numero
+C-1301,2016-07,Indic-CM,32,5,105.01,numero
+C-1301,2016-07,Indic-CM,32,6,125.13,numero
+C-1301,2016-07,Indic-CM,32,7,122.0,numero
+C-1301,2016-07,Indic-CM,32,9,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2016-07,Indic-CM,32,10,108.96,numero
+C-1301,2016-07,Indic-CM,32,11,112.15,numero
+C-1301,2016-07,Indic-CM,32,12,82.39,numero
+C-1301,2016-07,Indic-CM,32,13,60.38,numero
+C-1301,2016-07,Indic-CM,32,14,80.95,numero
+C-1301,2016-07,Indic-CM,32,15,88.36,numero
+C-1301,2016-07,Indic-CM,32,16,81.17,numero
+C-1301,2016-07,Indic-CM,33,0,Adeudos / Pasivo Total (%),texto
+C-1301,2016-07,Indic-CM,33,1,3.19,numero
+C-1301,2016-07,Indic-CM,33,2,3.35,numero
+C-1301,2016-07,Indic-CM,33,3,0.21,numero
+C-1301,2016-07,Indic-CM,33,4,11.01,numero
+C-1301,2016-07,Indic-CM,33,5,5.27,numero
+C-1301,2016-07,Indic-CM,33,6,1.85,numero
+C-1301,2016-07,Indic-CM,33,7,0.0,numero
+C-1301,2016-07,Indic-CM,33,9,Adeudos / Pasivo Total (%),texto
+C-1301,2016-07,Indic-CM,33,10,0.84,numero
+C-1301,2016-07,Indic-CM,33,11,13.15,numero
+C-1301,2016-07,Indic-CM,33,12,5.78,numero
+C-1301,2016-07,Indic-CM,33,13,4.25,numero
+C-1301,2016-07,Indic-CM,33,14,5.53,numero
+C-1301,2016-07,Indic-CM,33,15,1.28,numero
+C-1301,2016-07,Indic-CM,33,16,5.42,numero
+C-1301,2016-07,Indic-CM,35,0,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2016-07,Indic-CM,35,9,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2016-07,Indic-CM,36,0,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2016-07,Indic-CM,36,1,0.41249906003077613,numero
+C-1301,2016-07,Indic-CM,36,2,0.7649260689134115,numero
+C-1301,2016-07,Indic-CM,36,3,0.3016831651809378,numero
+C-1301,2016-07,Indic-CM,36,4,-0.25698226638309274,numero
+C-1301,2016-07,Indic-CM,36,5,0.07774467588488404,numero
+C-1301,2016-07,Indic-CM,36,6,-0.192574030303534,numero
+C-1301,2016-07,Indic-CM,36,7,0.9974661129167155,numero
+C-1301,2016-07,Indic-CM,36,9,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2016-07,Indic-CM,36,10,0.37960021699475655,numero
+C-1301,2016-07,Indic-CM,36,11,-0.45601846185209544,numero
+C-1301,2016-07,Indic-CM,36,12,0.1934311555298414,numero
+C-1301,2016-07,Indic-CM,36,13,-0.26276977714341115,numero
+C-1301,2016-07,Indic-CM,36,14,0.1304985371612803,numero
+C-1301,2016-07,Indic-CM,36,15,3.9474974676208805,numero
+C-1301,2016-07,Indic-CM,36,16,0.23330082848255546,numero
+C-1301,2016-07,Indic-CM,37,0,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2016-07,Indic-CM,37,9,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2016-07,Indic-CM,38,0,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2016-07,Indic-CM,38,9,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2016-07,Indic-CM,39,0,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto
+C-1301,2016-07,Indic-CM,39,9,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto

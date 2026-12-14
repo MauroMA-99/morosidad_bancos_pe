@@ -1,0 +1,135 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1253,2024-10,CM,0,0,Flujo de Créditos Castigados por Tipo de Crédito y Caja Municipal,texto
+C-1253,2024-10,CM,1,0,2024-10-31,fecha
+C-1253,2024-10,CM,2,0,( En miles de Soles ),texto
+C-1253,2024-10,CM,4,0,Empresas,texto
+C-1253,2024-10,CM,4,1,FLUJO MENSUAL DE CASTIGOS,texto
+C-1253,2024-10,CM,4,8,Total,texto
+C-1253,2024-10,CM,5,1,Corporativos *,texto
+C-1253,2024-10,CM,5,2,Grandes empresas *,texto
+C-1253,2024-10,CM,5,3,Medianas empresas *,texto
+C-1253,2024-10,CM,5,4,Pequeñas empresas *,texto
+C-1253,2024-10,CM,5,5,Micro     empresas *,texto
+C-1253,2024-10,CM,5,6,Consumo,texto
+C-1253,2024-10,CM,5,7,Hipotecarios,texto
+C-1253,2024-10,CM,7,0,CMAC Arequipa,texto
+C-1253,2024-10,CM,7,1,0.0,numero
+C-1253,2024-10,CM,7,2,0.0,numero
+C-1253,2024-10,CM,7,3,0.0,numero
+C-1253,2024-10,CM,7,4,2724.2515,numero
+C-1253,2024-10,CM,7,5,631.1113399999999,numero
+C-1253,2024-10,CM,7,6,677.26457,numero
+C-1253,2024-10,CM,7,7,0.0,numero
+C-1253,2024-10,CM,7,8,4032.62741,numero
+C-1253,2024-10,CM,8,0,CMAC Cusco,texto
+C-1253,2024-10,CM,8,1,0.0,numero
+C-1253,2024-10,CM,8,2,0.0,numero
+C-1253,2024-10,CM,8,3,0.0,numero
+C-1253,2024-10,CM,8,4,17145.19818,numero
+C-1253,2024-10,CM,8,5,5029.4564900000005,numero
+C-1253,2024-10,CM,8,6,4275.02819,numero
+C-1253,2024-10,CM,8,7,0.0,numero
+C-1253,2024-10,CM,8,8,26449.68286,numero
+C-1253,2024-10,CM,9,0,CMAC Del Santa,texto
+C-1253,2024-10,CM,9,1,0.0,numero
+C-1253,2024-10,CM,9,2,0.0,numero
+C-1253,2024-10,CM,9,3,0.0,numero
+C-1253,2024-10,CM,9,4,0.0,numero
+C-1253,2024-10,CM,9,5,0.0,numero
+C-1253,2024-10,CM,9,6,0.0,numero
+C-1253,2024-10,CM,9,7,0.0,numero
+C-1253,2024-10,CM,9,8,0.0,numero
+C-1253,2024-10,CM,10,0,CMAC Huancayo,texto
+C-1253,2024-10,CM,10,1,0.0,numero
+C-1253,2024-10,CM,10,2,0.0,numero
+C-1253,2024-10,CM,10,3,0.0,numero
+C-1253,2024-10,CM,10,4,11114.23843,numero
+C-1253,2024-10,CM,10,5,6111.71532,numero
+C-1253,2024-10,CM,10,6,5061.5790099999995,numero
+C-1253,2024-10,CM,10,7,0.0,numero
+C-1253,2024-10,CM,10,8,22287.532760000002,numero
+C-1253,2024-10,CM,11,0,CMAC Ica,texto
+C-1253,2024-10,CM,11,1,0.0,numero
+C-1253,2024-10,CM,11,2,0.0,numero
+C-1253,2024-10,CM,11,3,55.21195,numero
+C-1253,2024-10,CM,11,4,2467.79333,numero
+C-1253,2024-10,CM,11,5,123.52340000000001,numero
+C-1253,2024-10,CM,11,6,562.25415,numero
+C-1253,2024-10,CM,11,7,0.0,numero
+C-1253,2024-10,CM,11,8,3208.78283,numero
+C-1253,2024-10,CM,12,0,CMAC Maynas,texto
+C-1253,2024-10,CM,12,1,0.0,numero
+C-1253,2024-10,CM,12,2,0.0,numero
+C-1253,2024-10,CM,12,3,0.0,numero
+C-1253,2024-10,CM,12,4,0.0,numero
+C-1253,2024-10,CM,12,5,0.0,numero
+C-1253,2024-10,CM,12,6,0.0,numero
+C-1253,2024-10,CM,12,7,0.0,numero
+C-1253,2024-10,CM,12,8,0.0,numero
+C-1253,2024-10,CM,13,0,CMAC Paita,texto
+C-1253,2024-10,CM,13,1,0.0,numero
+C-1253,2024-10,CM,13,2,0.0,numero
+C-1253,2024-10,CM,13,3,0.0,numero
+C-1253,2024-10,CM,13,4,0.0,numero
+C-1253,2024-10,CM,13,5,0.0,numero
+C-1253,2024-10,CM,13,6,0.0,numero
+C-1253,2024-10,CM,13,7,0.0,numero
+C-1253,2024-10,CM,13,8,0.0,numero
+C-1253,2024-10,CM,14,0,CMAC Piura,texto
+C-1253,2024-10,CM,14,1,0.0,numero
+C-1253,2024-10,CM,14,2,0.0,numero
+C-1253,2024-10,CM,14,3,0.0,numero
+C-1253,2024-10,CM,14,4,116.09907000000001,numero
+C-1253,2024-10,CM,14,5,644.9622800000001,numero
+C-1253,2024-10,CM,14,6,539.1936900000001,numero
+C-1253,2024-10,CM,14,7,0.0,numero
+C-1253,2024-10,CM,14,8,1300.25504,numero
+C-1253,2024-10,CM,16,0,CMAC Tacna,texto
+C-1253,2024-10,CM,16,1,0.0,numero
+C-1253,2024-10,CM,16,2,0.0,numero
+C-1253,2024-10,CM,16,3,0.0,numero
+C-1253,2024-10,CM,16,4,656.91034,numero
+C-1253,2024-10,CM,16,5,2001.38135,numero
+C-1253,2024-10,CM,16,6,1270.8883,numero
+C-1253,2024-10,CM,16,7,0.0,numero
+C-1253,2024-10,CM,16,8,3929.17999,numero
+C-1253,2024-10,CM,17,0,CMAC Trujillo,texto
+C-1253,2024-10,CM,17,1,0.0,numero
+C-1253,2024-10,CM,17,2,0.0,numero
+C-1253,2024-10,CM,17,3,0.0,numero
+C-1253,2024-10,CM,17,4,4266.02889,numero
+C-1253,2024-10,CM,17,5,2051.69704,numero
+C-1253,2024-10,CM,17,6,741.5854,numero
+C-1253,2024-10,CM,17,7,0.0,numero
+C-1253,2024-10,CM,17,8,7059.3113299999995,numero
+C-1253,2024-10,CM,19,0,TOTAL CAJAS MUNICIPALES DE AHORRO Y CRÉDITO,texto
+C-1253,2024-10,CM,19,1,0.0,numero
+C-1253,2024-10,CM,19,2,0.0,numero
+C-1253,2024-10,CM,19,3,55.21195,numero
+C-1253,2024-10,CM,19,4,38490.51974,numero
+C-1253,2024-10,CM,19,5,16593.84722,numero
+C-1253,2024-10,CM,19,6,13127.793310000001,numero
+C-1253,2024-10,CM,19,7,0.0,numero
+C-1253,2024-10,CM,19,8,68267.37221999999,numero
+C-1253,2024-10,CM,20,0,CMCP Lima,texto
+C-1253,2024-10,CM,20,1,0.0,numero
+C-1253,2024-10,CM,20,2,0.0,numero
+C-1253,2024-10,CM,20,3,0.0,numero
+C-1253,2024-10,CM,20,4,0.0,numero
+C-1253,2024-10,CM,20,5,0.0,numero
+C-1253,2024-10,CM,20,6,0.0,numero
+C-1253,2024-10,CM,20,7,0.0,numero
+C-1253,2024-10,CM,20,8,0.0,numero
+C-1253,2024-10,CM,22,0,TOTAL CAJAS MUNICIPALES,texto
+C-1253,2024-10,CM,22,1,0.0,numero
+C-1253,2024-10,CM,22,2,0.0,numero
+C-1253,2024-10,CM,22,3,55.21195,numero
+C-1253,2024-10,CM,22,4,38490.51974,numero
+C-1253,2024-10,CM,22,5,16593.84722,numero
+C-1253,2024-10,CM,22,6,13127.793310000001,numero
+C-1253,2024-10,CM,22,7,0.0,numero
+C-1253,2024-10,CM,22,8,68267.37221999999,numero
+C-1253,2024-10,CM,24,0,"Nota: Información obtenida del Reporte N°. 25, Información de Tranferencias de Cartera Crediticia, de Castigos y Condonaciones de Créditos.",texto
+C-1253,2024-10,CM,25,0,"Las definiciones de los tipos de crédito se encuentran en el Numeral 4 del Capítulo I del Reglamento para la Evaluación y Clasificación del Deudor y la Exigencia de Provisiones, aprobado mediante Resolución SBS N° 11356-2008.",texto
+C-1253,2024-10,CM,26,0,http://intranet1.sbs.gob.pe/idxall/seguros/doc/resolucion/11356-2008.r.doc,texto
+C-1253,2024-10,CM,27,0,"* La Resolución SBS N° 2368-2023, que modifica el ""Reglamento para la Evaluación y Clasificación del Deudor y la Exigencia de Provisiones"", establece nuevos criterios para la tipificación de créditos, los cuales entrarán en vigor en octubre de 2024. Entre los principales cambios se incluyen la incorporación del nivel de ventas o ingresos como criterio para todos los créditos empresariales, así como la consideración del tipo de crédito de la empresa con mayores ventas cuando el deudor pertenezca a un grupo económico. Estos ajustes llevarán a cambios en la distribución de los créditos empresariales por tipo (número de deudores y saldo de créditos) en comparación con los criterios anteriores, vigentes hasta septiembre de 2024.													",texto

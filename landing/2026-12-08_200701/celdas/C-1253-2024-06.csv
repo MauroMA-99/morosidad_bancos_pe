@@ -1,0 +1,144 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1253,2024-06,CM,0,0,Flujo de Créditos Castigados por Tipo de Crédito y Caja Municipal,texto
+C-1253,2024-06,CM,1,0,2024-06-30,fecha
+C-1253,2024-06,CM,2,0,( En miles de Soles ),texto
+C-1253,2024-06,CM,4,0,Empresas,texto
+C-1253,2024-06,CM,4,1,FLUJO MENSUAL DE CASTIGOS,texto
+C-1253,2024-06,CM,4,8,Total,texto
+C-1253,2024-06,CM,5,1,Corporativos,texto
+C-1253,2024-06,CM,5,2,Grandes empresas,texto
+C-1253,2024-06,CM,5,3,Medianas empresas,texto
+C-1253,2024-06,CM,5,4,Pequeñas empresas,texto
+C-1253,2024-06,CM,5,5,Micro     empresas,texto
+C-1253,2024-06,CM,5,6,Consumo,texto
+C-1253,2024-06,CM,5,7,Hipotecarios,texto
+C-1253,2024-06,CM,7,0,CMAC Arequipa,texto
+C-1253,2024-06,CM,7,1,0.0,numero
+C-1253,2024-06,CM,7,2,0.0,numero
+C-1253,2024-06,CM,7,3,141.57059,numero
+C-1253,2024-06,CM,7,4,20560.47891,numero
+C-1253,2024-06,CM,7,5,7336.79306,numero
+C-1253,2024-06,CM,7,6,7429.83028,numero
+C-1253,2024-06,CM,7,7,0.0,numero
+C-1253,2024-06,CM,7,8,35468.67284,numero
+C-1253,2024-06,CM,8,0,CMAC Cusco,texto
+C-1253,2024-06,CM,8,1,0.0,numero
+C-1253,2024-06,CM,8,2,0.0,numero
+C-1253,2024-06,CM,8,3,97.0203,numero
+C-1253,2024-06,CM,8,4,17979.72019,numero
+C-1253,2024-06,CM,8,5,3552.4114,numero
+C-1253,2024-06,CM,8,6,4243.39293,numero
+C-1253,2024-06,CM,8,7,0.0,numero
+C-1253,2024-06,CM,8,8,25872.544820000003,numero
+C-1253,2024-06,CM,9,0,CMAC Del Santa,texto
+C-1253,2024-06,CM,9,1,0.0,numero
+C-1253,2024-06,CM,9,2,0.0,numero
+C-1253,2024-06,CM,9,3,0.0,numero
+C-1253,2024-06,CM,9,4,0.0,numero
+C-1253,2024-06,CM,9,5,0.0,numero
+C-1253,2024-06,CM,9,6,0.0,numero
+C-1253,2024-06,CM,9,7,0.0,numero
+C-1253,2024-06,CM,9,8,0.0,numero
+C-1253,2024-06,CM,10,0,CMAC Huancayo,texto
+C-1253,2024-06,CM,10,1,0.0,numero
+C-1253,2024-06,CM,10,2,0.0,numero
+C-1253,2024-06,CM,10,3,109.10808,numero
+C-1253,2024-06,CM,10,4,11932.60709,numero
+C-1253,2024-06,CM,10,5,11927.17396,numero
+C-1253,2024-06,CM,10,6,6516.48941,numero
+C-1253,2024-06,CM,10,7,43.771809999999995,numero
+C-1253,2024-06,CM,10,8,30529.150349999996,numero
+C-1253,2024-06,CM,11,0,CMAC Ica,texto
+C-1253,2024-06,CM,11,1,0.0,numero
+C-1253,2024-06,CM,11,2,0.0,numero
+C-1253,2024-06,CM,11,3,0.0,numero
+C-1253,2024-06,CM,11,4,4274.089019999999,numero
+C-1253,2024-06,CM,11,5,1361.83729,numero
+C-1253,2024-06,CM,11,6,2291.31498,numero
+C-1253,2024-06,CM,11,7,0.0,numero
+C-1253,2024-06,CM,11,8,7927.241289999999,numero
+C-1253,2024-06,CM,12,0,CMAC Maynas,texto
+C-1253,2024-06,CM,12,1,0.0,numero
+C-1253,2024-06,CM,12,2,0.0,numero
+C-1253,2024-06,CM,12,3,70.29986,numero
+C-1253,2024-06,CM,12,4,1549.5243400000002,numero
+C-1253,2024-06,CM,12,5,1533.91214,numero
+C-1253,2024-06,CM,12,6,808.80005,numero
+C-1253,2024-06,CM,12,7,0.0,numero
+C-1253,2024-06,CM,12,8,3962.53639,numero
+C-1253,2024-06,CM,13,0,CMAC Paita,texto
+C-1253,2024-06,CM,13,1,0.0,numero
+C-1253,2024-06,CM,13,2,0.0,numero
+C-1253,2024-06,CM,13,3,0.0,numero
+C-1253,2024-06,CM,13,4,0.0,numero
+C-1253,2024-06,CM,13,5,0.0,numero
+C-1253,2024-06,CM,13,6,0.0,numero
+C-1253,2024-06,CM,13,7,0.0,numero
+C-1253,2024-06,CM,13,8,0.0,numero
+C-1253,2024-06,CM,14,0,CMAC Piura,texto
+C-1253,2024-06,CM,14,1,0.0,numero
+C-1253,2024-06,CM,14,2,0.0,numero
+C-1253,2024-06,CM,14,3,62.51,numero
+C-1253,2024-06,CM,14,4,8499.5318,numero
+C-1253,2024-06,CM,14,5,3707.58344,numero
+C-1253,2024-06,CM,14,6,3636.36412,numero
+C-1253,2024-06,CM,14,7,0.0,numero
+C-1253,2024-06,CM,14,8,15905.989360000001,numero
+C-1253,2024-06,CM,15,0,CMAC Sullana *,texto
+C-1253,2024-06,CM,15,1,0.0,numero
+C-1253,2024-06,CM,15,2,0.0,numero
+C-1253,2024-06,CM,15,3,0.0,numero
+C-1253,2024-06,CM,15,4,0.0,numero
+C-1253,2024-06,CM,15,5,0.0,numero
+C-1253,2024-06,CM,15,6,0.0,numero
+C-1253,2024-06,CM,15,7,0.0,numero
+C-1253,2024-06,CM,15,8,0.0,numero
+C-1253,2024-06,CM,16,0,CMAC Tacna,texto
+C-1253,2024-06,CM,16,1,0.0,numero
+C-1253,2024-06,CM,16,2,0.0,numero
+C-1253,2024-06,CM,16,3,77.30552,numero
+C-1253,2024-06,CM,16,4,3056.34959,numero
+C-1253,2024-06,CM,16,5,137.70681,numero
+C-1253,2024-06,CM,16,6,810.36865,numero
+C-1253,2024-06,CM,16,7,0.0,numero
+C-1253,2024-06,CM,16,8,4081.7305699999997,numero
+C-1253,2024-06,CM,17,0,CMAC Trujillo,texto
+C-1253,2024-06,CM,17,1,0.0,numero
+C-1253,2024-06,CM,17,2,0.0,numero
+C-1253,2024-06,CM,17,3,0.0,numero
+C-1253,2024-06,CM,17,4,3543.7308900000003,numero
+C-1253,2024-06,CM,17,5,3075.7998900000002,numero
+C-1253,2024-06,CM,17,6,1224.90744,numero
+C-1253,2024-06,CM,17,7,0.0,numero
+C-1253,2024-06,CM,17,8,7844.438220000001,numero
+C-1253,2024-06,CM,19,0,TOTAL CAJAS MUNICIPALES DE AHORRO Y CRÉDITO,texto
+C-1253,2024-06,CM,19,1,0.0,numero
+C-1253,2024-06,CM,19,2,0.0,numero
+C-1253,2024-06,CM,19,3,557.81435,numero
+C-1253,2024-06,CM,19,4,71396.03183,numero
+C-1253,2024-06,CM,19,5,32633.217989999997,numero
+C-1253,2024-06,CM,19,6,26961.467859999997,numero
+C-1253,2024-06,CM,19,7,43.771809999999995,numero
+C-1253,2024-06,CM,19,8,131592.30384,numero
+C-1253,2024-06,CM,20,0,CMCP Lima,texto
+C-1253,2024-06,CM,20,1,0.0,numero
+C-1253,2024-06,CM,20,2,0.0,numero
+C-1253,2024-06,CM,20,3,300.25113,numero
+C-1253,2024-06,CM,20,4,1610.99504,numero
+C-1253,2024-06,CM,20,5,994.77549,numero
+C-1253,2024-06,CM,20,6,893.0913,numero
+C-1253,2024-06,CM,20,7,0.0,numero
+C-1253,2024-06,CM,20,8,3799.11296,numero
+C-1253,2024-06,CM,22,0,TOTAL CAJAS MUNICIPALES,texto
+C-1253,2024-06,CM,22,1,0.0,numero
+C-1253,2024-06,CM,22,2,0.0,numero
+C-1253,2024-06,CM,22,3,858.06548,numero
+C-1253,2024-06,CM,22,4,73007.02687,numero
+C-1253,2024-06,CM,22,5,33627.99348,numero
+C-1253,2024-06,CM,22,6,27854.559159999997,numero
+C-1253,2024-06,CM,22,7,43.771809999999995,numero
+C-1253,2024-06,CM,22,8,135391.4168,numero
+C-1253,2024-06,CM,24,0,"Nota: Información obtenida del Reporte N°. 25, Información de Tranferencias de Cartera Crediticia, de Castigos y Condonaciones de Créditos.",texto
+C-1253,2024-06,CM,25,0,"Las definiciones de los tipos de crédito se encuentran en el Numeral 4 del Capítulo I del Reglamento para la Evaluación y Clasificación del Deudor y la Exigencia de Provisiones, aprobado mediante Resolución SBS N° 11356-2008.",texto
+C-1253,2024-06,CM,26,0,http://intranet1.sbs.gob.pe/idxall/seguros/doc/resolucion/11356-2008.r.doc,texto
+C-1253,2024-06,CM,27,0,"* La información de CMAC Sullana corresponde al 31/05/2024. Mediante Resolución SBS N° 2497-2024 del 12/07/2024, se declaró la disolución e inicio de liquidación de la Caja Municipal de Ahorro y Crédito de Sullana S.A. en intervención, sometida a Régimen Especial Transitorio.",texto

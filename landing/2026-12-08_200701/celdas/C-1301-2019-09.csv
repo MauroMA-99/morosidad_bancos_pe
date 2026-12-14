@@ -1,0 +1,367 @@
+cuadro,periodo,hoja,fila,columna,valor,tipo
+C-1301,2019-09,Indic-CM,0,0,Actualizado al 20/11/2019,texto
+C-1301,2019-09,Indic-CM,1,0,Indicadores Financieros por Caja Municipal,texto
+C-1301,2019-09,Indic-CM,1,9,Indicadores Financieros por Caja Municipal,texto
+C-1301,2019-09,Indic-CM,2,0,2019-09-30,fecha
+C-1301,2019-09,Indic-CM,2,9,2019-09-30,fecha
+C-1301,2019-09,Indic-CM,4,1,CMAC                      Arequipa,texto
+C-1301,2019-09,Indic-CM,4,2,CMAC                      Cusco,texto
+C-1301,2019-09,Indic-CM,4,3,CMAC Del Santa,texto
+C-1301,2019-09,Indic-CM,4,4,CMAC Huancayo,texto
+C-1301,2019-09,Indic-CM,4,5,"CMAC 
+Ica ",texto
+C-1301,2019-09,Indic-CM,4,6,CMAC                           Maynas,texto
+C-1301,2019-09,Indic-CM,4,7,CMAC                          Paita,texto
+C-1301,2019-09,Indic-CM,4,10,CMAC                            Piura,texto
+C-1301,2019-09,Indic-CM,4,11,CMAC                            Sullana,texto
+C-1301,2019-09,Indic-CM,4,12,"CMAC 
+Tacna",texto
+C-1301,2019-09,Indic-CM,4,13,CMAC                            Trujillo,texto
+C-1301,2019-09,Indic-CM,4,14,"TOTAL
+CMAC",texto
+C-1301,2019-09,Indic-CM,4,15,"CMCP
+Lima",texto
+C-1301,2019-09,Indic-CM,4,16,"TOTAL
+CM",texto
+C-1301,2019-09,Indic-CM,6,0,SOLVENCIA,texto
+C-1301,2019-09,Indic-CM,6,9,SOLVENCIA,texto
+C-1301,2019-09,Indic-CM,7,0,Ratio de Capital Global,texto
+C-1301,2019-09,Indic-CM,7,1,14.36,numero
+C-1301,2019-09,Indic-CM,7,2,14.62,numero
+C-1301,2019-09,Indic-CM,7,3,15.23,numero
+C-1301,2019-09,Indic-CM,7,4,13.92,numero
+C-1301,2019-09,Indic-CM,7,5,15.04,numero
+C-1301,2019-09,Indic-CM,7,6,17.14,numero
+C-1301,2019-09,Indic-CM,7,7,17.67,numero
+C-1301,2019-09,Indic-CM,7,9,Ratio de Capital Global,texto
+C-1301,2019-09,Indic-CM,7,10,15.8,numero
+C-1301,2019-09,Indic-CM,7,11,13.48,numero
+C-1301,2019-09,Indic-CM,7,12,15.22,numero
+C-1301,2019-09,Indic-CM,7,13,20.75,numero
+C-1301,2019-09,Indic-CM,7,14,15.126075341245203,numero
+C-1301,2019-09,Indic-CM,7,15,13.84,numero
+C-1301,2019-09,Indic-CM,7,16,15.102755922328052,numero
+C-1301,2019-09,Indic-CM,8,0,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2019-09,Indic-CM,8,1,8.2,numero
+C-1301,2019-09,Indic-CM,8,2,7.43,numero
+C-1301,2019-09,Indic-CM,8,3,4.07,numero
+C-1301,2019-09,Indic-CM,8,4,7.76,numero
+C-1301,2019-09,Indic-CM,8,5,6.07,numero
+C-1301,2019-09,Indic-CM,8,6,5.24,numero
+C-1301,2019-09,Indic-CM,8,7,3.95,numero
+C-1301,2019-09,Indic-CM,8,9,Pasivo Total / Capital Social y Reservas ( Nº de veces ),texto
+C-1301,2019-09,Indic-CM,8,10,9.72,numero
+C-1301,2019-09,Indic-CM,8,11,7.4,numero
+C-1301,2019-09,Indic-CM,8,12,6.65,numero
+C-1301,2019-09,Indic-CM,8,13,4.34,numero
+C-1301,2019-09,Indic-CM,8,14,7.33,numero
+C-1301,2019-09,Indic-CM,8,15,3.81,numero
+C-1301,2019-09,Indic-CM,8,16,7.23,numero
+C-1301,2019-09,Indic-CM,10,0,CALIDAD DE ACTIVOS *,texto
+C-1301,2019-09,Indic-CM,10,9,CALIDAD DE ACTIVOS *,texto
+C-1301,2019-09,Indic-CM,11,0,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2019-09,Indic-CM,11,1,5.39,numero
+C-1301,2019-09,Indic-CM,11,2,4.96,numero
+C-1301,2019-09,Indic-CM,11,3,22.49,numero
+C-1301,2019-09,Indic-CM,11,4,2.67,numero
+C-1301,2019-09,Indic-CM,11,5,5.95,numero
+C-1301,2019-09,Indic-CM,11,6,6.66,numero
+C-1301,2019-09,Indic-CM,11,7,17.76,numero
+C-1301,2019-09,Indic-CM,11,9,Créditos Atrasados (criterio SBS)** / Créditos Directos,texto
+C-1301,2019-09,Indic-CM,11,10,7.95,numero
+C-1301,2019-09,Indic-CM,11,11,17.34,numero
+C-1301,2019-09,Indic-CM,11,12,9.77,numero
+C-1301,2019-09,Indic-CM,11,13,6.88,numero
+C-1301,2019-09,Indic-CM,11,14,6.9,numero
+C-1301,2019-09,Indic-CM,11,15,20.46,numero
+C-1301,2019-09,Indic-CM,11,16,7.12,numero
+C-1301,2019-09,Indic-CM,12,0,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2019-09,Indic-CM,12,1,4.282836949457849,numero
+C-1301,2019-09,Indic-CM,12,2,4.2224803532553,numero
+C-1301,2019-09,Indic-CM,12,3,21.33951404819212,numero
+C-1301,2019-09,Indic-CM,12,4,1.9996533840559307,numero
+C-1301,2019-09,Indic-CM,12,5,5.133192406774333,numero
+C-1301,2019-09,Indic-CM,12,6,5.765893291251075,numero
+C-1301,2019-09,Indic-CM,12,7,15.174613031537998,numero
+C-1301,2019-09,Indic-CM,12,9,Créditos Atrasados con más de 90 días de atraso / Créditos Directos,texto
+C-1301,2019-09,Indic-CM,12,10,6.193050318197871,numero
+C-1301,2019-09,Indic-CM,12,11,15.643223405139839,numero
+C-1301,2019-09,Indic-CM,12,12,8.485403813457781,numero
+C-1301,2019-09,Indic-CM,12,13,5.952477780175466,numero
+C-1301,2019-09,Indic-CM,12,14,5.774195181080153,numero
+C-1301,2019-09,Indic-CM,12,15,18.310222972112445,numero
+C-1301,2019-09,Indic-CM,12,16,5.975138062699256,numero
+C-1301,2019-09,Indic-CM,13,0,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2019-09,Indic-CM,13,1,5.31,numero
+C-1301,2019-09,Indic-CM,13,2,4.92,numero
+C-1301,2019-09,Indic-CM,13,3,21.64,numero
+C-1301,2019-09,Indic-CM,13,4,2.65,numero
+C-1301,2019-09,Indic-CM,13,5,5.96,numero
+C-1301,2019-09,Indic-CM,13,6,6.63,numero
+C-1301,2019-09,Indic-CM,13,7,17.6,numero
+C-1301,2019-09,Indic-CM,13,9,Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN,texto
+C-1301,2019-09,Indic-CM,13,10,7.42,numero
+C-1301,2019-09,Indic-CM,13,11,17.35,numero
+C-1301,2019-09,Indic-CM,13,12,9.24,numero
+C-1301,2019-09,Indic-CM,13,13,6.78,numero
+C-1301,2019-09,Indic-CM,13,14,6.75,numero
+C-1301,2019-09,Indic-CM,13,15,19.91,numero
+C-1301,2019-09,Indic-CM,13,16,6.96,numero
+C-1301,2019-09,Indic-CM,14,0,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2019-09,Indic-CM,14,1,10.64,numero
+C-1301,2019-09,Indic-CM,14,2,7.26,numero
+C-1301,2019-09,Indic-CM,14,3,67.2,numero
+C-1301,2019-09,Indic-CM,14,4,7.06,numero
+C-1301,2019-09,Indic-CM,14,5,5.51,numero
+C-1301,2019-09,Indic-CM,14,6,11.03,numero
+C-1301,2019-09,Indic-CM,14,7,74.65,numero
+C-1301,2019-09,Indic-CM,14,9,Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME,texto
+C-1301,2019-09,Indic-CM,14,10,29.17,numero
+C-1301,2019-09,Indic-CM,14,11,16.57,numero
+C-1301,2019-09,Indic-CM,14,12,42.94,numero
+C-1301,2019-09,Indic-CM,14,13,23.28,numero
+C-1301,2019-09,Indic-CM,14,14,18.11,numero
+C-1301,2019-09,Indic-CM,14,15,34.78,numero
+C-1301,2019-09,Indic-CM,14,16,18.82,numero
+C-1301,2019-09,Indic-CM,15,0,Provisiones / Créditos Atrasados (%),texto
+C-1301,2019-09,Indic-CM,15,1,158.24,numero
+C-1301,2019-09,Indic-CM,15,2,144.72,numero
+C-1301,2019-09,Indic-CM,15,3,100.95,numero
+C-1301,2019-09,Indic-CM,15,4,161.76,numero
+C-1301,2019-09,Indic-CM,15,5,145.43,numero
+C-1301,2019-09,Indic-CM,15,6,132.0,numero
+C-1301,2019-09,Indic-CM,15,7,104.74,numero
+C-1301,2019-09,Indic-CM,15,9,Provisiones / Créditos Atrasados (%),texto
+C-1301,2019-09,Indic-CM,15,10,111.88,numero
+C-1301,2019-09,Indic-CM,15,11,100.18,numero
+C-1301,2019-09,Indic-CM,15,12,113.48,numero
+C-1301,2019-09,Indic-CM,15,13,135.33,numero
+C-1301,2019-09,Indic-CM,15,14,127.2,numero
+C-1301,2019-09,Indic-CM,15,15,77.34,numero
+C-1301,2019-09,Indic-CM,15,16,124.9,numero
+C-1301,2019-09,Indic-CM,16,0,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2019-09,Indic-CM,16,1,7.0,numero
+C-1301,2019-09,Indic-CM,16,2,6.31,numero
+C-1301,2019-09,Indic-CM,16,3,27.05,numero
+C-1301,2019-09,Indic-CM,16,4,3.62,numero
+C-1301,2019-09,Indic-CM,16,5,7.03,numero
+C-1301,2019-09,Indic-CM,16,6,8.97,numero
+C-1301,2019-09,Indic-CM,16,7,20.84,numero
+C-1301,2019-09,Indic-CM,16,9,Cartera de Alto Riesgo / Créditos Directos (%),texto
+C-1301,2019-09,Indic-CM,16,10,10.14,numero
+C-1301,2019-09,Indic-CM,16,11,23.2,numero
+C-1301,2019-09,Indic-CM,16,12,11.9,numero
+C-1301,2019-09,Indic-CM,16,13,8.35,numero
+C-1301,2019-09,Indic-CM,16,14,8.89,numero
+C-1301,2019-09,Indic-CM,16,15,21.1,numero
+C-1301,2019-09,Indic-CM,16,16,9.09,numero
+C-1301,2019-09,Indic-CM,18,0,EFICIENCIA Y GESTIÓN,texto
+C-1301,2019-09,Indic-CM,18,9,EFICIENCIA Y GESTIÓN,texto
+C-1301,2019-09,Indic-CM,19,0,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2019-09,Indic-CM,19,1,8.373593447119273,numero
+C-1301,2019-09,Indic-CM,19,2,8.15441823042852,numero
+C-1301,2019-09,Indic-CM,19,3,17.141926155960952,numero
+C-1301,2019-09,Indic-CM,19,4,9.658052334175213,numero
+C-1301,2019-09,Indic-CM,19,5,9.976562723743037,numero
+C-1301,2019-09,Indic-CM,19,6,11.519286256726689,numero
+C-1301,2019-09,Indic-CM,19,7,20.370353035514697,numero
+C-1301,2019-09,Indic-CM,19,9,Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%),texto
+C-1301,2019-09,Indic-CM,19,10,10.364440577441538,numero
+C-1301,2019-09,Indic-CM,19,11,8.557584841289772,numero
+C-1301,2019-09,Indic-CM,19,12,8.522861777837456,numero
+C-1301,2019-09,Indic-CM,19,13,11.283912313102409,numero
+C-1301,2019-09,Indic-CM,19,14,9.376682784031544,numero
+C-1301,2019-09,Indic-CM,19,15,13.928612522944489,numero
+C-1301,2019-09,Indic-CM,19,16,9.452391977741486,numero
+C-1301,2019-09,Indic-CM,20,0,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2019-09,Indic-CM,20,1,52.89701541729518,numero
+C-1301,2019-09,Indic-CM,20,2,58.594678778132405,numero
+C-1301,2019-09,Indic-CM,20,3,91.39032338320591,numero
+C-1301,2019-09,Indic-CM,20,4,61.838049096294746,numero
+C-1301,2019-09,Indic-CM,20,5,60.10306288082128,numero
+C-1301,2019-09,Indic-CM,20,6,69.3439268327623,numero
+C-1301,2019-09,Indic-CM,20,7,81.29847197174189,numero
+C-1301,2019-09,Indic-CM,20,9,Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%),texto
+C-1301,2019-09,Indic-CM,20,10,63.88164173162215,numero
+C-1301,2019-09,Indic-CM,20,11,70.43981687880216,numero
+C-1301,2019-09,Indic-CM,20,12,64.47742205382009,numero
+C-1301,2019-09,Indic-CM,20,13,66.83389956467268,numero
+C-1301,2019-09,Indic-CM,20,14,61.28309650473205,numero
+C-1301,2019-09,Indic-CM,20,15,74.13916318217059,numero
+C-1301,2019-09,Indic-CM,20,16,61.544159000444445,numero
+C-1301,2019-09,Indic-CM,21,0,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2019-09,Indic-CM,21,1,19.687201054528675,numero
+C-1301,2019-09,Indic-CM,21,2,17.501240661507012,numero
+C-1301,2019-09,Indic-CM,21,3,18.536488543834217,numero
+C-1301,2019-09,Indic-CM,21,4,19.53976138528894,numero
+C-1301,2019-09,Indic-CM,21,5,19.51157997668288,numero
+C-1301,2019-09,Indic-CM,21,6,20.980558083977936,numero
+C-1301,2019-09,Indic-CM,21,7,28.20019861444522,numero
+C-1301,2019-09,Indic-CM,21,9,Ingresos Financieros Anualizados / Activo Productivo Promedio (%),texto
+C-1301,2019-09,Indic-CM,21,10,17.97512164385443,numero
+C-1301,2019-09,Indic-CM,21,11,16.99910984151663,numero
+C-1301,2019-09,Indic-CM,21,12,17.21730436181201,numero
+C-1301,2019-09,Indic-CM,21,13,16.49718201286763,numero
+C-1301,2019-09,Indic-CM,21,14,18.465835201616102,numero
+C-1301,2019-09,Indic-CM,21,15,24.246705567407297,numero
+C-1301,2019-09,Indic-CM,21,16,18.551859942675616,numero
+C-1301,2019-09,Indic-CM,22,0,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2019-09,Indic-CM,22,1,1320.8379071458332,numero
+C-1301,2019-09,Indic-CM,22,2,1297.581559904803,numero
+C-1301,2019-09,Indic-CM,22,3,411.498126724138,numero
+C-1301,2019-09,Indic-CM,22,4,1084.9657221533614,numero
+C-1301,2019-09,Indic-CM,22,5,918.0497842707423,numero
+C-1301,2019-09,Indic-CM,22,6,791.7163684493041,numero
+C-1301,2019-09,Indic-CM,22,7,391.8507569503546,numero
+C-1301,2019-09,Indic-CM,22,9,Créditos Directos / Empleados (Miles S/),texto
+C-1301,2019-09,Indic-CM,22,10,1185.9429198842665,numero
+C-1301,2019-09,Indic-CM,22,11,1108.311453655483,numero
+C-1301,2019-09,Indic-CM,22,12,1089.902532651715,numero
+C-1301,2019-09,Indic-CM,22,13,993.1086130235365,numero
+C-1301,2019-09,Indic-CM,22,14,1131.988464919919,numero
+C-1301,2019-09,Indic-CM,22,15,940.1314996899224,numero
+C-1301,2019-09,Indic-CM,22,16,1128.2976240617388,numero
+C-1301,2019-09,Indic-CM,23,0,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2019-09,Indic-CM,23,1,29318.020597919072,numero
+C-1301,2019-09,Indic-CM,23,2,30914.546236494847,numero
+C-1301,2019-09,Indic-CM,23,3,9546.75654,numero
+C-1301,2019-09,Indic-CM,23,4,25661.79795006211,numero
+C-1301,2019-09,Indic-CM,23,5,25027.78578547619,numero
+C-1301,2019-09,Indic-CM,23,6,18101.515151363637,numero
+C-1301,2019-09,Indic-CM,23,7,8500.147189230767,numero
+C-1301,2019-09,Indic-CM,23,9,Créditos Directos / Número de Oficinas (Miles S/),texto
+C-1301,2019-09,Indic-CM,23,10,20167.337845053193,numero
+C-1301,2019-09,Indic-CM,23,11,28744.129518831167,numero
+C-1301,2019-09,Indic-CM,23,12,26649.874830645163,numero
+C-1301,2019-09,Indic-CM,23,13,19590.249664047617,numero
+C-1301,2019-09,Indic-CM,23,14,24870.97150653675,numero
+C-1301,2019-09,Indic-CM,23,15,10106.413621666667,numero
+C-1301,2019-09,Indic-CM,23,16,24301.887904978586,numero
+C-1301,2019-09,Indic-CM,24,0,Depósitos/ Créditos Directos (%),texto
+C-1301,2019-09,Indic-CM,24,1,91.35,numero
+C-1301,2019-09,Indic-CM,24,2,95.81,numero
+C-1301,2019-09,Indic-CM,24,3,148.1,numero
+C-1301,2019-09,Indic-CM,24,4,88.65,numero
+C-1301,2019-09,Indic-CM,24,5,99.34,numero
+C-1301,2019-09,Indic-CM,24,6,91.66,numero
+C-1301,2019-09,Indic-CM,24,7,109.39,numero
+C-1301,2019-09,Indic-CM,24,9,Depósitos/ Créditos Directos (%),texto
+C-1301,2019-09,Indic-CM,24,10,118.69,numero
+C-1301,2019-09,Indic-CM,24,11,103.3,numero
+C-1301,2019-09,Indic-CM,24,12,104.7,numero
+C-1301,2019-09,Indic-CM,24,13,111.71,numero
+C-1301,2019-09,Indic-CM,24,14,99.98,numero
+C-1301,2019-09,Indic-CM,24,15,89.67,numero
+C-1301,2019-09,Indic-CM,24,16,99.82,numero
+C-1301,2019-09,Indic-CM,26,0,RENTABILIDAD,texto
+C-1301,2019-09,Indic-CM,26,9,RENTABILIDAD,texto
+C-1301,2019-09,Indic-CM,27,0,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2019-09,Indic-CM,27,1,18.671967790061224,numero
+C-1301,2019-09,Indic-CM,27,2,14.83862448374578,numero
+C-1301,2019-09,Indic-CM,27,3,-7.014632729836967,numero
+C-1301,2019-09,Indic-CM,27,4,19.363267417058157,numero
+C-1301,2019-09,Indic-CM,27,5,13.24443158664716,numero
+C-1301,2019-09,Indic-CM,27,6,8.649162081042107,numero
+C-1301,2019-09,Indic-CM,27,7,-3.0009630982080617,numero
+C-1301,2019-09,Indic-CM,27,9,Utilidad Neta Anualizada sobre Patrimonio Promedio (%),texto
+C-1301,2019-09,Indic-CM,27,10,11.710899033964589,numero
+C-1301,2019-09,Indic-CM,27,11,-7.207576223896059,numero
+C-1301,2019-09,Indic-CM,27,12,-0.43781752923123884,numero
+C-1301,2019-09,Indic-CM,27,13,8.105099593639945,numero
+C-1301,2019-09,Indic-CM,27,14,11.982072802002033,numero
+C-1301,2019-09,Indic-CM,27,15,-8.246092127877795,numero
+C-1301,2019-09,Indic-CM,27,16,11.554051565782297,numero
+C-1301,2019-09,Indic-CM,28,0,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2019-09,Indic-CM,28,1,2.3156260028151583,numero
+C-1301,2019-09,Indic-CM,28,2,2.187063521980109,numero
+C-1301,2019-09,Indic-CM,28,3,-1.1158329208145756,numero
+C-1301,2019-09,Indic-CM,28,4,2.4618232124271997,numero
+C-1301,2019-09,Indic-CM,28,5,2.05795679839208,numero
+C-1301,2019-09,Indic-CM,28,6,1.4706555000976183,numero
+C-1301,2019-09,Indic-CM,28,7,-0.5605686207637556,numero
+C-1301,2019-09,Indic-CM,28,9,Utilidad Neta Anualizada sobre Activo Promedio (%),texto
+C-1301,2019-09,Indic-CM,28,10,1.213851245499867,numero
+C-1301,2019-09,Indic-CM,28,11,-0.6685640705177037,numero
+C-1301,2019-09,Indic-CM,28,12,-0.06000873998541676,numero
+C-1301,2019-09,Indic-CM,28,13,1.5738111878881886,numero
+C-1301,2019-09,Indic-CM,28,14,1.5521456767832837,numero
+C-1301,2019-09,Indic-CM,28,15,-1.313807513820933,numero
+C-1301,2019-09,Indic-CM,28,16,1.502644413241056,numero
+C-1301,2019-09,Indic-CM,30,0,LIQUIDEZ,texto
+C-1301,2019-09,Indic-CM,30,9,LIQUIDEZ,texto
+C-1301,2019-09,Indic-CM,31,0,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2019-09,Indic-CM,31,1,20.25,numero
+C-1301,2019-09,Indic-CM,31,2,27.66,numero
+C-1301,2019-09,Indic-CM,31,3,59.58,numero
+C-1301,2019-09,Indic-CM,31,4,27.7,numero
+C-1301,2019-09,Indic-CM,31,5,29.34,numero
+C-1301,2019-09,Indic-CM,31,6,39.99,numero
+C-1301,2019-09,Indic-CM,31,7,0.0,numero
+C-1301,2019-09,Indic-CM,31,9,Ratio de Liquidez en M.N. (%) (promedio del mes),texto
+C-1301,2019-09,Indic-CM,31,10,56.19,numero
+C-1301,2019-09,Indic-CM,31,11,45.75,numero
+C-1301,2019-09,Indic-CM,31,12,35.84,numero
+C-1301,2019-09,Indic-CM,31,13,48.07,numero
+C-1301,2019-09,Indic-CM,31,14,35.29,numero
+C-1301,2019-09,Indic-CM,31,15,33.76,numero
+C-1301,2019-09,Indic-CM,31,16,35.27,numero
+C-1301,2019-09,Indic-CM,32,0,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2019-09,Indic-CM,32,1,121.29,numero
+C-1301,2019-09,Indic-CM,32,2,93.76,numero
+C-1301,2019-09,Indic-CM,32,3,100.73,numero
+C-1301,2019-09,Indic-CM,32,4,94.18,numero
+C-1301,2019-09,Indic-CM,32,5,77.93,numero
+C-1301,2019-09,Indic-CM,32,6,103.05,numero
+C-1301,2019-09,Indic-CM,32,7,0.0,numero
+C-1301,2019-09,Indic-CM,32,9,Ratio de Liquidez en M.E. (%) (promedio del mes),texto
+C-1301,2019-09,Indic-CM,32,10,132.71,numero
+C-1301,2019-09,Indic-CM,32,11,132.18,numero
+C-1301,2019-09,Indic-CM,32,12,87.59,numero
+C-1301,2019-09,Indic-CM,32,13,90.73,numero
+C-1301,2019-09,Indic-CM,32,14,113.27,numero
+C-1301,2019-09,Indic-CM,32,15,99.37,numero
+C-1301,2019-09,Indic-CM,32,16,112.93,numero
+C-1301,2019-09,Indic-CM,33,0,Adeudos / Pasivo Total (%),texto
+C-1301,2019-09,Indic-CM,33,1,4.94,numero
+C-1301,2019-09,Indic-CM,33,2,1.87,numero
+C-1301,2019-09,Indic-CM,33,3,0.0,numero
+C-1301,2019-09,Indic-CM,33,4,8.03,numero
+C-1301,2019-09,Indic-CM,33,5,3.27,numero
+C-1301,2019-09,Indic-CM,33,6,5.88,numero
+C-1301,2019-09,Indic-CM,33,7,0.0,numero
+C-1301,2019-09,Indic-CM,33,9,Adeudos / Pasivo Total (%),texto
+C-1301,2019-09,Indic-CM,33,10,1.85,numero
+C-1301,2019-09,Indic-CM,33,11,11.58,numero
+C-1301,2019-09,Indic-CM,33,12,0.64,numero
+C-1301,2019-09,Indic-CM,33,13,0.47,numero
+C-1301,2019-09,Indic-CM,33,14,4.58,numero
+C-1301,2019-09,Indic-CM,33,15,7.16,numero
+C-1301,2019-09,Indic-CM,33,16,4.62,numero
+C-1301,2019-09,Indic-CM,35,0,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2019-09,Indic-CM,35,9,POSICIÓN EN MONEDA EXTRANJERA,texto
+C-1301,2019-09,Indic-CM,36,0,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2019-09,Indic-CM,36,1,-0.3362280451102654,numero
+C-1301,2019-09,Indic-CM,36,2,0.28597154064169905,numero
+C-1301,2019-09,Indic-CM,36,3,-0.21335909032437947,numero
+C-1301,2019-09,Indic-CM,36,4,-0.08454098615295633,numero
+C-1301,2019-09,Indic-CM,36,5,-0.057234535346911565,numero
+C-1301,2019-09,Indic-CM,36,6,0.2438583821400865,numero
+C-1301,2019-09,Indic-CM,36,7,0.57985313424335,numero
+C-1301,2019-09,Indic-CM,36,9,Posición Global en M.E. / Patrimonio Efectivo ( %),texto
+C-1301,2019-09,Indic-CM,36,10,6.772671279509583,numero
+C-1301,2019-09,Indic-CM,36,11,-0.3673305465202124,numero
+C-1301,2019-09,Indic-CM,36,12,0.09516159338482466,numero
+C-1301,2019-09,Indic-CM,36,13,0.0411276968704154,numero
+C-1301,2019-09,Indic-CM,36,14,0.972195679726368,numero
+C-1301,2019-09,Indic-CM,36,15,0.7591319078996482,numero
+C-1301,2019-09,Indic-CM,36,16,0.968642283642691,numero
+C-1301,2019-09,Indic-CM,37,0,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2019-09,Indic-CM,37,9,Nota: La definición de los Indicadores se encuentra en el Glosario de Términos e Indicadores.,texto
+C-1301,2019-09,Indic-CM,38,0,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2019-09,Indic-CM,38,9,         Los valores anualizados se obtienen de la siguiente manera: valor del mes + valor a diciembre del año anterior - valor del mismo mes del año anterior. El promedio corresponde a los últimos doce meses.,texto
+C-1301,2019-09,Indic-CM,39,0,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto
+C-1301,2019-09,Indic-CM,39,9,"* A partir de enero de 2013, los saldos de créditos vigentes, reestructurados, refinanciados, vencidos y en cobranza judicial se encuentran neteados de los ingresos no devengados por arrendamiento financiero y lease-back.",texto
+C-1301,2019-09,Indic-CM,40,0,"** Un crédito se considera vencido cuando tiene más de 15 días de atraso para los créditos corporativos, a grandes y a medianas empresas; más de 30 días para los créditos a pequeñas y microempresas; y en el caso de los créditos hipotecarios",texto
+C-1301,2019-09,Indic-CM,40,9,"** Un crédito se considera vencido cuando tiene más de 15 días de atraso para los créditos corporativos, a grandes y a medianas empresas; más de 30 días para los créditos a pequeñas y microempresas; y en el caso de los créditos hipotecarios",texto
+C-1301,2019-09,Indic-CM,41,0,"  y de consumo, se considera vencida la cuota con más de 30 días de atraso y el saldo si se supera los 90 días.",texto
+C-1301,2019-09,Indic-CM,41,9,"  y de consumo, se considera vencida la cuota con más de 30 días de atraso y el saldo si se supera los 90 días.",texto

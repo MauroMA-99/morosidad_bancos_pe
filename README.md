@@ -57,7 +57,8 @@ referencia/cargar_referencia.py        carga las dos tablas en Databricks, sin V
 extractor/credenciales.py      lee el .env con las credenciales de Databricks
 extractor/consola.py           deja la consola de Windows en UTF-8 (acentos)
 extractor/probar_databricks.py prueba de conexión a Databricks (solo lectura)
-landing/AAAA-MM-DD_HHMMSS/     una carpeta por extracción; vive solo aquí, no en el repo
+landing/AAAA-MM-DD_HHMMSS/     una carpeta por extracción; vive en la PC. En el repo hay una
+                               de muestra (2026-12-08_200701): manifiesto y celdas, sin los Excel
 notebooks_databricks/00_preparacion.py  crea el esquema y el Volume
 notebooks_databricks/01_bronze.py       Volume -> bronze_cells + bronze_files
 notebooks_databricks/02_silver.py       bronze -> silver_series + silver_quarantine
