@@ -285,9 +285,17 @@ limpiar(ax, rejilla=False)
 plt.show()
 
 display(spark.sql(f"""
-SELECT nombre, tipo, concat_ws('  ·  ', sort_array(collect_list(denominacion))) AS etiquetas
-FROM {destino}.`ref_entities` GROUP BY nombre, tipo
-HAVING count(*) > 1 ORDER BY count(*) DESC, nombre
+SELECT nombre, tipo, etiquetas
+FROM (
+  -- el recuento se calcula aquí dentro y se usa fuera por su nombre: el motor serverless
+  -- rechaza repetir count(*) en HAVING y en ORDER BY
+  SELECT nombre, tipo, count(*) AS cuantas,
+         concat_ws('  ·  ', sort_array(collect_list(denominacion))) AS etiquetas
+  FROM {destino}.`ref_entities`
+  GROUP BY nombre, tipo
+)
+WHERE cuantas > 1
+ORDER BY cuantas DESC, nombre
 """))
 
 # COMMAND ----------
