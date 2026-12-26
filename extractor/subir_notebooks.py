@@ -16,8 +16,13 @@ Uso:
     python extractor/subir_notebooks.py --subir --notebook 02_silver
     python extractor/subir_notebooks.py --subir --carpeta /Users/alguien/pruebas
 
-Por omisión la carpeta destino es el directorio personal del dueño del token, que se consulta
-al propio Databricks: así el repo no guarda ninguna dirección de correo.
+Por omisión la carpeta destino es /Users/<tu usuario>/deterioroFinanc_cajas. El usuario se le
+pregunta a Databricks al ejecutar, en vez de escribirlo aquí: es una dirección de correo y este
+repositorio es público.
+
+El token necesita el alcance `workspace`. Databricks reduce el alcance de un token por su cuenta
+si lleva 30 días sin usar una familia de APIs, así que conviene fijar los alcances a mano al
+crearlo: workspace, files, unity-catalog y sql.
 """
 
 import argparse
@@ -38,6 +43,10 @@ CARPETA = RAIZ / "notebooks_databricks"
 PRIMERA_LINEA = "# Databricks notebook source"
 SEPARADOR = "# COMMAND ----------"
 TIEMPO = (15, 120)
+
+# Carpeta del workspace donde vive la copia de los notebooks. Solo el nombre: delante va
+# /Users/<usuario>, que se averigua al ejecutar.
+CARPETA_WORKSPACE = "deterioroFinanc_cajas"
 
 
 def notebooks():
@@ -104,19 +113,40 @@ def pedir(metodo, base, ruta_api, cabeceras, cuerpo=None):
     detalle = " ".join(r.text.split())[:220]
     mensajes = {
         401: "Databricks rechazó el token (401): revisa DATABRICKS_TOKEN en el .env.",
-        403: "Databricks no permite esta operación con tu token (403). Si la API de workspace "
-             "no está habilitada, importa los notebooks a mano desde Workspace > Import.",
+        403: "Databricks rechazó la operación (403). Si el mensaje de abajo dice «does not have "
+             "required scopes», el token existe pero no alcanza para esta API: crea uno nuevo en "
+             "Settings > Developer > Access tokens y marca a mano los alcances workspace, files, "
+             "unity-catalog y sql. Databricks estrecha solo los alcances de un token que lleva 30 "
+             "días sin usar una familia de APIs.",
     }
     sys.exit(f"ERROR en {ruta_api}: {mensajes.get(r.status_code, f'HTTP {r.status_code}')} [{detalle}]")
 
 
 def casa(base, cabeceras):
-    """El directorio personal del dueño del token, preguntado al propio Databricks."""
+    """
+    La carpeta del proyecto dentro del directorio personal del dueño del token.
+
+    El usuario se le pregunta a Databricks en el momento de ejecutar, en vez de escribirlo
+    en el repositorio: el nombre de usuario es una dirección de correo, y este repositorio
+    es público.
+    """
     r = pedir("GET", base, "/api/2.0/preview/scim/v2/Me", cabeceras)
     quien = r.json().get("userName")
     if not quien:
         sys.exit("ERROR: Databricks no devolvió el usuario del token; indica --carpeta a mano.")
-    return f"/Users/{quien}/{RAIZ.name}"
+    return f"/Users/{quien}/{CARPETA_WORKSPACE}"
+
+
+def discreta(ruta):
+    """
+    La ruta sin el correo, para los registros de la integración continua.
+
+    Los registros de un repositorio público los ve cualquiera, así que ahí la ruta se
+    imprime con el usuario tapado. En tu PC se imprime entera, que es donde sirve.
+    """
+    if not os.environ.get("CI"):
+        return ruta
+    return re.sub(r"(/Users/)[^/]+", r"\1<usuario>", ruta)
 
 
 def main():
@@ -156,20 +186,26 @@ def main():
         print("No se ejecutan aquí: `spark` y `dbutils` solo existen en el clúster.")
 
     if args.subir:
-        host, _, token = obtener()
+        # El HTTP_PATH es la dirección del SQL warehouse y aquí no se usa: solo se habla con
+        # la API REST. Así la integración continua guarda dos secretos en vez de tres.
+        host, _, token = obtener(("DATABRICKS_HOST", "DATABRICKS_TOKEN"))
         base, cabeceras = f"https://{host}", {"Authorization": f"Bearer {token}"}
         carpeta = args.carpeta or casa(base, cabeceras)
         if not carpeta.startswith("/"):
             sys.exit(f"ERROR: --carpeta tiene que ser una ruta absoluta del workspace (recibido: {carpeta!r})")
         pedir("POST", base, "/api/2.0/workspace/mkdirs", cabeceras, {"path": carpeta})
-        print(f"Subiendo {len(lista)} notebook(s) a {carpeta}")
+        print(f"Subiendo {len(lista)} notebook(s) a {discreta(carpeta)}")
         for x in lista:
+            # overwrite=True: el del repositorio manda. Lo que se haya editado a mano en el
+            # workspace con ese nombre se pierde, que es justo lo que se quiere de una copia
+            # que debe reflejar el repositorio.
             contenido = base64.b64encode(x.read_bytes()).decode("ascii")
             pedir("POST", base, "/api/2.0/workspace/import", cabeceras,
                   {"path": f"{carpeta}/{x.stem}", "format": "SOURCE", "language": "PYTHON",
                    "content": contenido, "overwrite": True})
-            print(f"  {x.name} -> {carpeta}/{x.stem}")
-        print(f"\nÁbrelos en https://{host}/#workspace{carpeta}")
+            print(f"  {x.name} -> {x.stem}")
+        if not os.environ.get("CI"):
+            print(f"\nÁbrelos en https://{host}/#workspace{carpeta}")
 
 
 if __name__ == "__main__":

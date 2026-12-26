@@ -31,13 +31,19 @@ def cargar_env(ruta=ARCHIVO_ENV):
         os.environ.setdefault(clave.strip(), valor.strip().strip("\"'"))
 
 
-def obtener():
-    """Devuelve (host, http_path, token). Falla con mensaje claro si falta algo."""
+def obtener(requiere=OBLIGATORIAS):
+    """
+    Devuelve (host, http_path, token). Falla con mensaje claro si falta algo.
+
+    `requiere` dice cuáles son imprescindibles. Por omisión, las tres. Quien solo habla con
+    la API REST no necesita DATABRICKS_HTTP_PATH, que es la dirección del SQL warehouse: así
+    un entorno de integración continua no tiene que guardar un secreto que no va a usar.
+    """
     cargar_env()
-    faltan = [v for v in OBLIGATORIAS if not os.environ.get(v, "").strip()]
+    faltan = [v for v in requiere if not os.environ.get(v, "").strip()]
     if faltan:
         sys.exit(f"ERROR: faltan {', '.join(faltan)}. Ponlas en {ARCHIVO_ENV} o como variables de entorno.")
 
     host = os.environ["DATABRICKS_HOST"].strip().rstrip("/")
     host = host.split("://", 1)[1] if "://" in host else host   # el conector pide solo el hostname
-    return host, os.environ["DATABRICKS_HTTP_PATH"].strip(), os.environ["DATABRICKS_TOKEN"].strip()
+    return host, os.environ.get("DATABRICKS_HTTP_PATH", "").strip(), os.environ["DATABRICKS_TOKEN"].strip()

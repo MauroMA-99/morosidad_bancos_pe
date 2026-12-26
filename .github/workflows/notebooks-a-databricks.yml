@@ -1,0 +1,60 @@
+# Copia los notebooks del repositorio al workspace de Databricks en cada push.
+#
+# La idea es que la carpeta del workspace sea un reflejo de notebooks_databricks/ y no una
+# copia que se va quedando vieja: lo que está en main es lo que está en Databricks.
+#
+# Hace falta configurar dos secretos en GitHub, en Settings > Secrets and variables >
+# Actions > New repository secret:
+#
+#   DATABRICKS_HOST    dbc-xxxxxxxx-xxxx.cloud.databricks.com   (sin https://)
+#   DATABRICKS_TOKEN   el token, que necesita el alcance `workspace`
+#
+# Los secretos no se ven en un repositorio público, pero los REGISTROS de ejecución sí.
+# Por eso el guion tapa el nombre de usuario cuando detecta que corre aquí: la ruta de
+# destino lleva una dirección de correo.
+
+name: Notebooks a Databricks
+
+on:
+  push:
+    branches: [main]
+    # Solo cuando cambia algo que afecte a la copia. Un cambio en el README no despierta esto.
+    paths:
+      - 'notebooks_databricks/**.py'
+      - 'extractor/subir_notebooks.py'
+      - 'extractor/credenciales.py'
+      - '.github/workflows/notebooks-a-databricks.yml'
+  # Para lanzarlo a mano desde la pestaña Actions sin tener que tocar un archivo.
+  workflow_dispatch:
+
+# Si llegan dos push seguidos, que no se pisen entre ellos subiendo a la vez.
+concurrency:
+  group: notebooks-a-databricks
+  cancel-in-progress: true
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    # Solo lee el repositorio; no escribe nada en GitHub.
+    permissions:
+      contents: read
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar lo que usa el guion
+        run: python -m pip install --quiet requests
+
+      - name: Ver qué notebooks hay
+        run: python extractor/subir_notebooks.py --listar
+
+      - name: Subirlos al workspace
+        env:
+          DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+        run: python extractor/subir_notebooks.py --subir

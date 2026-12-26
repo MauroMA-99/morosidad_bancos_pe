@@ -140,6 +140,53 @@ Free Edition el warehouse es 2X-Small y puede tardar un minuto en arrancar si es
 Comprobado el 2026-11-21: conexión correcta, catálogo `workspace`. Las tablas de este
 proyecto van en el esquema `workspace.morosidad`, con la capa como prefijo del nombre.
 
+### Los alcances del token
+
+Un token no vale lo mismo para todo. Databricks le asigna **alcances**, y si lleva treinta días
+sin usar una familia de APIs se la quita por su cuenta. Entonces las llamadas no fallan con
+«token inválido» sino con un mensaje distinto, que nombra lo que falta:
+
+```
+403  {"error_code":403,"message":"Provided access token does not have required scopes: workspace"}
+```
+
+Al crear el token en **Settings › Developer › Access tokens** conviene marcar los alcances a
+mano, porque hacerlo desactiva ese estrechamiento automático. Este proyecto usa cuatro:
+
+| Alcance | Para qué |
+| --- | --- |
+| `workspace` | copiar los notebooks al workspace |
+| `files` | subir y borrar en el Volume |
+| `unity-catalog` | crear el esquema, el Volume y las tablas |
+| `sql` | las dos tablas de referencia, que entran por `INSERT` |
+
+## Los notebooks, sincronizados solos
+
+La copia de los notebooks en el workspace debe reflejar el repositorio, no quedarse vieja. Hay
+dos caminos y usan el mismo guion:
+
+```
+python extractor/subir_notebooks.py --subir
+```
+
+Sube los cuatro `.py` a `/Users/<tu usuario>/deterioroFinanc_cajas`, sobrescribiendo. El usuario
+se le pregunta a Databricks al ejecutar, de modo que el correo no está escrito en ningún archivo
+del repositorio, que es público.
+
+Y en cada *push* a `main` que toque un notebook, el flujo
+[`.github/workflows/notebooks-a-databricks.yml`](.github/workflows/notebooks-a-databricks.yml)
+hace lo mismo sin que haya que acordarse. Necesita dos secretos en **Settings › Secrets and
+variables › Actions**: `DATABRICKS_HOST` y `DATABRICKS_TOKEN`.
+
+Dos decisiones que conviene conocer:
+
+- **Sube solo los `.py`.** El guion reconoce un notebook por su primera línea, no por la
+  extensión, así que los `.ipynb` de vista previa quedan fuera solos. Importa, porque Databricks
+  guarda un notebook sin extensión: `01_bronze.py` y `01_bronze.ipynb` aterrizarían los dos como
+  `01_bronze` y chocarían.
+- **Manda el repositorio.** La subida va con `overwrite`, así que lo que se haya editado a mano
+  en esa carpeta del workspace se pierde. Si experimentas en el navegador, hazlo en otra carpeta.
+
 ---
 
 <a id="fase-0"></a>
