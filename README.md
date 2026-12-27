@@ -38,7 +38,7 @@ escribe cuando la fase se ejecuta.
 Al margen de la cadena hay un notebook de diagnóstico,
 `notebooks_databricks/90_exploracion_bronze.py`, que no escribe ninguna tabla y el Job no
 ejecuta. Lleva el 90 por eso. Enseña, con los datos ya cargados, en qué estado llega la fuente
-y dónde se resuelve cada defecto: los catorce hallazgos sobre el formato, con su evidencia y
+y dónde se resuelve cada defecto: los quince hallazgos sobre el formato, con su evidencia y
 con el control que los vigila.
 
 ## Estructura

@@ -26,11 +26,17 @@
 # MAGIC
 # MAGIC ## Qué no hace
 # MAGIC
-# MAGIC No nombra los conceptos. El encabezado de dos niveles de `C-1207` tiene un emparejamiento que no
-# MAGIC es el que haría un lector humano —`Vencidos` lleva debajo `Hasta 4 meses`, y `En Cobranza Judicial`
-# MAGIC lleva debajo `Reestruct. y Refinanciados`—, así que los dos niveles se guardan **tal como vienen**,
-# MAGIC con su índice de columna, y nombrarlos es decisión de gold o del analista, no una inferencia del
-# MAGIC código. Tampoco corrige los totales que no cuadran: los mide y los deja anotados.
+# MAGIC No renombra conceptos. Las etiquetas llegan con la redacción de la fuente, y decidir que
+# MAGIC `Vencidos` significa *cartera vencida* le toca a gold o al analista, no al código. Tampoco corrige
+# MAGIC los totales que no cuadran: los mide y los deja anotados.
+# MAGIC
+# MAGIC Lo que sí hace es **no propagar un subnivel que no reparte nada**. La fila de subniveles de
+# MAGIC `C-1207` trae `Hasta 4 meses` bajo `Vencidos` y `Reestruct. y Refinanciados` bajo
+# MAGIC `En Cobranza Judicial`, y ninguna de las dos describe su columna: cruzadas contra el balance del
+# MAGIC `C-1101`, esas columnas resultan ser **todos** los vencidos y la cobranza judicial entera, en 1533
+# MAGIC de 1533 pares entidad·mes. Descartar ese subnivel no es renombrar: es dejar de afirmar algo que la
+# MAGIC propia fuente desmiente cuando publica sus indicadores. La regla que lo decide está más abajo, en
+# MAGIC la rama con entidades en filas.
 
 # COMMAND ----------
 
@@ -352,6 +358,15 @@ print(f"rama transpuesta: {spark.table('largo_transpuesto').count():,} valores")
 # MAGIC El nivel de arriba se arrastra a la derecha, porque la celda combinada guarda su texto solo en la
 # MAGIC primera columna. El de abajo **no se arrastra**: cuando falta, es que esa columna no tiene
 # MAGIC subnivel, y rellenarlo inventaría una distinción que la fuente no hace.
+# MAGIC
+# MAGIC Y para usarse, el de abajo tiene una condición más: **solo cuenta cuando su etiqueta de arriba
+# MAGIC abarca más de una columna**. Si `Vigentes` se reparte entre dos, el subnivel es lo único que las
+# MAGIC distingue y hace falta; si `Vencidos` ocupa una sola, la etiqueta de arriba ya identifica la
+# MAGIC columna entera y lo que haya debajo no está partiendo nada. La regla mira la estructura, nunca el
+# MAGIC texto, y de ahí sale su virtud: descarta los dos subniveles falsos de `C-1207` sin nombrarlos ni
+# MAGIC conocerlos, deja intactos los siete de `C-1253` —donde `FLUJO MENSUAL DE CASTIGOS` sí cubre siete
+# MAGIC columnas—, sigue valiendo si la SBS reescribe esas etiquetas, y recuperaría el subnivel solo el día
+# MAGIC en que pasara a repartir de verdad.
 
 # COMMAND ----------
 
@@ -408,19 +423,29 @@ WITH marco AS (
     ON  h.carpeta_extraccion = c.carpeta_extraccion AND h.cuadro = c.cuadro
     AND h.periodo = c.periodo AND h.hoja = c.hoja AND h.fila = c.fila AND h.nivel = 2
   WHERE c.tipo = 'texto' AND c.columna >= 1
+), propagado AS (
+  SELECT m.carpeta_extraccion, m.cuadro, m.periodo, m.hoja, m.columna,
+    last_value(a.texto, true) OVER (
+      PARTITION BY m.carpeta_extraccion, m.cuadro, m.periodo, m.hoja
+      ORDER BY m.columna ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS nivel_1,
+    b.texto AS nivel_2
+  FROM marco m
+  LEFT JOIN nivel_1 a
+    ON  a.carpeta_extraccion = m.carpeta_extraccion AND a.cuadro = m.cuadro
+    AND a.periodo = m.periodo AND a.hoja = m.hoja AND a.columna = m.columna
+  LEFT JOIN nivel_2 b
+    ON  b.carpeta_extraccion = m.carpeta_extraccion AND b.cuadro = m.cuadro
+    AND b.periodo = m.periodo AND b.hoja = m.hoja AND b.columna = m.columna
 )
-SELECT m.carpeta_extraccion, m.cuadro, m.periodo, m.hoja, m.columna,
-  last_value(a.texto, true) OVER (
-    PARTITION BY m.carpeta_extraccion, m.cuadro, m.periodo, m.hoja
-    ORDER BY m.columna ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS nivel_1,
-  b.texto AS nivel_2
-FROM marco m
-LEFT JOIN nivel_1 a
-  ON  a.carpeta_extraccion = m.carpeta_extraccion AND a.cuadro = m.cuadro
-  AND a.periodo = m.periodo AND a.hoja = m.hoja AND a.columna = m.columna
-LEFT JOIN nivel_2 b
-  ON  b.carpeta_extraccion = m.carpeta_extraccion AND b.cuadro = m.cuadro
-  AND b.periodo = m.periodo AND b.hoja = m.hoja AND b.columna = m.columna
+-- Un subnivel solo distingue algo si su etiqueta de arriba se reparte entre varias columnas. Si
+-- ocupa una sola, lo de abajo no parte nada y no se propaga; se guarda en nivel_2_fuente para
+-- poder contarlo después, y no entra en silver_series.
+SELECT carpeta_extraccion, cuadro, periodo, hoja, columna, nivel_1,
+  CASE WHEN count(*) OVER (
+         PARTITION BY carpeta_extraccion, cuadro, periodo, hoja, nivel_1) > 1
+       THEN nivel_2 END AS nivel_2,
+  nivel_2 AS nivel_2_fuente
+FROM propagado
 """)
 
 spark.sql("""
@@ -429,7 +454,7 @@ SELECT c.carpeta_extraccion, c.cuadro, c.periodo, c.hoja, c.fila, c.columna,
        c.valor AS crudo, try_cast(c.valor AS DOUBLE) AS valor,
        d.denominacion, d.codigo, d.nombre, d.tipo_entidad,
        CAST(NULL AS STRING) AS moneda,
-       k.nivel_1 AS concepto_nivel_1, k.nivel_2 AS concepto_nivel_2,
+       k.nivel_1 AS concepto_nivel_1, k.nivel_2 AS concepto_nivel_2, k.nivel_2_fuente,
        CAST(NULL AS STRING) AS grupo
 FROM celdas c
 JOIN filas_datos d
@@ -469,7 +494,7 @@ CREATE OR REPLACE TABLE {destino}.`silver_series` (
   es_agregado        BOOLEAN COMMENT 'TRUE en los dos totales oficiales: nunca se suman con las entidades',
   denominacion       STRING  COMMENT 'la etiqueta de la fuente con los blancos colapsados; el texto literal, con sus 22 espacios o su salto de línea, sigue en bronze_cells en la misma fila y columna',
   concepto_nivel_1   STRING  COMMENT 'concepto con la redacción de la fuente, sin renombrar ni mapear; solo con los blancos colapsados',
-  concepto_nivel_2   STRING  COMMENT 'subnivel del encabezado, cuando el cuadro lo tiene; NULL si no',
+  concepto_nivel_2   STRING  COMMENT 'subnivel del encabezado, solo cuando reparte un concepto entre varias columnas; NULL si el concepto ocupa una sola columna, porque entonces el subnivel no parte nada, y NULL también si el cuadro no tiene subniveles. El texto descartado sigue en bronze_cells, en la misma fila y columna',
   grupo              STRING  COMMENT 'sección del cuadro (SOLVENCIA, CALIDAD DE ACTIVOS...), solo C-1301',
   moneda             STRING  COMMENT 'MN, ME o TOTAL; solo C-1101, que separa moneda',
   valor              DOUBLE  COMMENT 'el número, sin redondear ni reescalar',
@@ -679,6 +704,112 @@ FROM por_fila
 WHERE suma_partes IS NOT NULL AND total_publicado IS NOT NULL
   AND abs(total_publicado - suma_partes) > abs(total_publicado) * 1e-9
 ORDER BY abs(total_publicado - suma_partes) DESC
+"""))
+
+# COMMAND ----------
+
+# MAGIC %md
+# MAGIC ## Aviso: subniveles descartados y lectura de las columnas
+# MAGIC
+# MAGIC Tres comprobaciones que **no fallan el notebook**, porque ninguna delataría un error de este
+# MAGIC código: delatarían que la fuente cambió y que hay que volver a mirarla antes de usar la serie.
+# MAGIC
+# MAGIC La primera cuenta los subniveles que la regla del ancho descartó. Hoy son **3 920**: las columnas
+# MAGIC de `Vencidos` y de `En Cobranza Judicial` de `C-1207`, 1 960 cada una, repartidas por los 142
+# MAGIC meses. Si baja a cero, la SBS arregló su encabezado; si sube, hay un cuadro nuevo con el mismo
+# MAGIC defecto.
+# MAGIC
+# MAGIC Las otras dos cruzan `C-1207` contra los otros dos cuadros, que es justo lo que ningún control
+# MAGIC interno alcanza: comparar un cuadro consigo mismo no ve un error que afecte por igual a la parte y
+# MAGIC al total, como ocurre con los dos incidentes conocidos. Contra el balance del `C-1101` no debería
+# MAGIC salir **nada salvo esos dos**, y los dos en la suma de vigentes. Contra el `C-1301` no debería
+# MAGIC salir nada en absoluto: ese es el que confirma que las columnas 4 y 5 siguen siendo los vencidos y
+# MAGIC la cobranza judicial, porque la propia SBS las suma para publicar su ratio de atraso.
+
+# COMMAND ----------
+
+descartados = spark.sql("""
+SELECT cuadro, concepto_nivel_1 AS concepto, nivel_2_fuente AS subnivel_descartado, count(*) AS filas
+FROM largo_filas
+WHERE nivel_2_fuente IS NOT NULL AND concepto_nivel_2 IS NULL
+GROUP BY cuadro, concepto_nivel_1, nivel_2_fuente
+ORDER BY filas DESC
+""")
+print(f"subniveles descartados por la regla del ancho: "
+      f"{descartados.agg({'filas': 'sum'}).first()[0] or 0:,}")
+display(descartados)
+
+# COMMAND ----------
+
+display(spark.sql(f"""
+WITH situacion AS (
+  SELECT periodo, entidad_codigo, entidad_nombre,
+         sum(CASE WHEN concepto_nivel_1 = 'Vigentes'                              THEN valor END) AS vigentes,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Reestructurados y Refinanciados%'   THEN valor END) AS refinanciados,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Vencidos%'                          THEN valor END) AS vencidos,
+         max(CASE WHEN concepto_nivel_1 LIKE 'En Cobranza Judicial%'              THEN valor END) AS judicial
+  FROM {destino}.`silver_series`
+  WHERE cuadro = 'C-1207'
+  GROUP BY periodo, entidad_codigo, entidad_nombre
+), balance AS (
+  SELECT periodo, entidad_codigo,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Vigentes%'                          THEN valor END) AS vigentes,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Refinanciados y Reestructurados%'   THEN valor END) AS refinanciados,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Vencidos%'                          THEN valor END) AS vencidos,
+         max(CASE WHEN concepto_nivel_1 LIKE 'En Cobranza Judicial%'              THEN valor END) AS judicial
+  FROM {destino}.`silver_series`
+  WHERE cuadro = 'C-1101' AND hoja = 'bg_cm' AND moneda = 'TOTAL'
+  GROUP BY periodo, entidad_codigo
+)
+SELECT s.periodo, s.entidad_nombre, x.concepto,
+       round(x.en_c1207, 5)                AS en_c1207,
+       round(x.en_balance, 5)              AS en_balance,
+       round(x.en_c1207 - x.en_balance, 5) AS diferencia
+FROM situacion s
+JOIN balance b USING (periodo, entidad_codigo)
+-- stack exige el mismo tipo en las tres columnas de cada fila; el CAST lo asegura
+LATERAL VIEW stack(4,
+  'Vigentes (col 1 + col 2)',        CAST(s.vigentes AS DOUBLE),      CAST(b.vigentes AS DOUBLE),
+  'Reestructurados y Refinanciados', CAST(s.refinanciados AS DOUBLE), CAST(b.refinanciados AS DOUBLE),
+  'Vencidos',                        CAST(s.vencidos AS DOUBLE),      CAST(b.vencidos AS DOUBLE),
+  'En Cobranza Judicial',            CAST(s.judicial AS DOUBLE),      CAST(b.judicial AS DOUBLE)
+) x AS concepto, en_c1207, en_balance
+WHERE x.en_c1207 IS NOT NULL AND x.en_balance IS NOT NULL
+  AND abs(x.en_c1207 - x.en_balance) > greatest(abs(x.en_balance) * 1e-9, 1e-6)
+ORDER BY abs(x.en_c1207 - x.en_balance) DESC
+"""))
+
+# COMMAND ----------
+
+display(spark.sql(f"""
+WITH publicado AS (
+  SELECT periodo, entidad_codigo,
+         max(valor) AS ratio_sbs
+  FROM {destino}.`silver_series`
+  WHERE cuadro = 'C-1301'
+    AND concepto_nivel_1 LIKE 'Créditos Atrasados%'
+    AND concepto_nivel_1 NOT LIKE '%90%'
+    AND (concepto_nivel_1 LIKE '%Créditos Directos'
+      OR concepto_nivel_1 LIKE '%Créditos Directos (%')
+  GROUP BY periodo, entidad_codigo
+), situacion AS (
+  SELECT periodo, entidad_codigo, entidad_nombre,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Vencidos%'             THEN valor END)
+       + max(CASE WHEN concepto_nivel_1 LIKE 'En Cobranza Judicial%' THEN valor END) AS atrasados,
+         max(CASE WHEN concepto_nivel_1 LIKE 'Total Créditos Directos%' THEN valor END) AS directos
+  FROM {destino}.`silver_series`
+  WHERE cuadro = 'C-1207'
+  GROUP BY periodo, entidad_codigo, entidad_nombre
+)
+SELECT s.periodo, s.entidad_nombre,
+       round(s.atrasados / s.directos * 100, 4) AS ratio_reconstruido,
+       round(p.ratio_sbs, 4)                    AS ratio_sbs,
+       round(s.atrasados / s.directos * 100 - p.ratio_sbs, 4) AS diferencia
+FROM situacion s
+JOIN publicado p USING (periodo, entidad_codigo)
+WHERE s.directos IS NOT NULL AND s.directos <> 0 AND s.atrasados IS NOT NULL
+  AND abs(s.atrasados / s.directos * 100 - p.ratio_sbs) > 0.02
+ORDER BY abs(s.atrasados / s.directos * 100 - p.ratio_sbs) DESC
 """))
 
 # COMMAND ----------
